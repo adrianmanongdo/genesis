@@ -1,0 +1,31 @@
+test_candidate_mismatch (test_genesis.Tests.test_candidate_mismatch) ... ok
+test_collision (test_genesis.Tests.test_collision) ... ok
+test_continuous_pause (test_genesis.Tests.test_continuous_pause) ... ok
+test_continuous_provider_cooldown (test_genesis.Tests.test_continuous_provider_cooldown) ... ok
+test_continuous_ready (test_genesis.Tests.test_continuous_ready) ... ok
+test_daily_budget (test_genesis.Tests.test_daily_budget) ... ok
+test_empty_idle (test_genesis.Tests.test_empty_idle) ... ok
+test_failed_qa_keeps_old (test_genesis.Tests.test_failed_qa_keeps_old) ... ok
+test_good_patch (test_genesis.Tests.test_good_patch) ... ok
+test_immutable_brief (test_genesis.Tests.test_immutable_brief) ... ok
+test_invalid_code (test_genesis.Tests.test_invalid_code) ... ok
+test_missing_docker_fails_closed (test_genesis.Tests.test_missing_docker_fails_closed) ... ok
+test_noop (test_genesis.Tests.test_noop) ... ok
+test_paid_model (test_genesis.Tests.test_paid_model) ... ok
+test_pause_scheduled (test_genesis.Tests.test_pause_scheduled) ... ok
+test_quota_failure_persisted (test_genesis.Tests.test_quota_failure_persisted) ... ok
+test_release (test_genesis.Tests.test_release) ... ok
+test_report_tampering (test_genesis.Tests.test_report_tampering) ... ok
+test_restricted_operations (test_genesis.Tests.test_restricted_operations) ... ok
+test_review_failure (test_genesis.Tests.test_review_failure) ... ok
+test_role_outputs_are_json (test_genesis.Tests.test_role_outputs_are_json) ... ok
+test_roles (test_genesis.Tests.test_roles) ... ok
+test_secret (test_genesis.Tests.test_secret) ... ok
+test_stale_rejected (test_genesis.Tests.test_stale_rejected) ... ok
+test_static_only_rejects (test_genesis.Tests.test_static_only_rejects) ... ok
+test_traversal (test_genesis.Tests.test_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.044s
+
+OK
