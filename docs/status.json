@@ -2,9 +2,139 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-10",
-    "calls": 0
+    "calls": 2,
+    "retry_after": "2026-12-10T03:05:57+00:00"
   },
-  "projects": {},
+  "projects": {
+    "2dpixelgame": {
+      "id": "2dpixelgame",
+      "runtime": "web",
+      "active": true,
+      "version": 0,
+      "attempt": 1,
+      "last_attempt": "2026-12-10T02:50:57+00:00",
+      "status": "deferred",
+      "last": {
+        "attempt": 1,
+        "version": 0,
+        "time": "2026-12-10T02:50:57+00:00",
+        "status": "deferred",
+        "task": "Implement a minimal playable prototype featuring a single pixel‑art character with idle and attack animations, basic left‑right movement, a simple combat button that triggers an attack animation and reduces a dummy health value, and an inventory UI that can toggle visibility.",
+        "reason": "Incomplete model response",
+        "summary": "",
+        "review": {},
+        "qa": [],
+        "calls": 2,
+        "panels": {
+          "plan": [
+            "Product Director",
+            "Principal Architect",
+            "Business Analyst",
+            "Program Manager",
+            "Game Engineer",
+            "Pixel Artist",
+            "Character Artist",
+            "Animator"
+          ],
+          "build": [
+            "Principal Architect",
+            "Refactoring Engineer",
+            "Game Engineer",
+            "Pixel Artist",
+            "Character Artist",
+            "Animator",
+            "Technical Artist",
+            "Level Designer",
+            "Networking Engineer",
+            "Game QA",
+            "Frontend Engineer",
+            "UI Designer",
+            "Accessibility Specialist",
+            "Design Systems Engineer"
+          ],
+          "review": [
+            "QA Lead",
+            "Functional Tester",
+            "Regression Engineer",
+            "Security Engineer",
+            "Performance Engineer",
+            "Accessibility Specialist",
+            "Release Manager",
+            "Supply Chain Auditor",
+            "Game QA",
+            "Technical Artist",
+            "Product Director",
+            "Program Manager",
+            "Business Analyst"
+          ]
+        }
+      },
+      "backlog": [
+        "Add multiple enemy types with simple AI",
+        "Implement quest system and dialogue boxes",
+        "Create a larger world map with scrolling",
+        "Add equipment system with stat modifications",
+        "Polish UI/UX and add sound effects"
+      ],
+      "history": [
+        {
+          "attempt": 1,
+          "version": 0,
+          "time": "2026-12-10T02:50:57+00:00",
+          "status": "deferred",
+          "task": "Implement a minimal playable prototype featuring a single pixel‑art character with idle and attack animations, basic left‑right movement, a simple combat button that triggers an attack animation and reduces a dummy health value, and an inventory UI that can toggle visibility.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Product Director",
+              "Program Manager",
+              "Business Analyst"
+            ]
+          }
+        }
+      ]
+    }
+  },
   "departments": {
     "Leadership & product": {
       "Product Director": "Preserve the original brief, prioritize user value and define measurable outcomes.",

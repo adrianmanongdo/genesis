@@ -1,0 +1,69 @@
+{
+  "attempt": 1,
+  "version": 0,
+  "backlog": [
+    "Add multiple enemy types with simple AI",
+    "Implement quest system and dialogue boxes",
+    "Create a larger world map with scrolling",
+    "Add equipment system with stat modifications",
+    "Polish UI/UX and add sound effects"
+  ],
+  "history": [
+    {
+      "attempt": 1,
+      "version": 0,
+      "time": "2026-12-10T02:50:57+00:00",
+      "status": "deferred",
+      "task": "Implement a minimal playable prototype featuring a single pixel‑art character with idle and attack animations, basic left‑right movement, a simple combat button that triggers an attack animation and reduces a dummy health value, and an inventory UI that can toggle visibility.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Product Director",
+          "Program Manager",
+          "Business Analyst"
+        ]
+      }
+    }
+  ],
+  "last_attempt": "2026-12-10T02:50:57+00:00"
+}
