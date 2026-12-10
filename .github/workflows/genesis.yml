@@ -1,0 +1,156 @@
+name: Genesis development cycle
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'Project ID (blank = oldest active project)'
+        required: false
+        type: string
+      prompt:
+        description: 'New project brief (blank for existing project)'
+        required: false
+        type: string
+      runtime:
+        description: 'Runtime for new project'
+        type: choice
+        options: [web, python, node]
+        default: web
+      action:
+        description: 'Develop, pause, or resume'
+        type: choice
+        options: [develop, pause, resume]
+        default: develop
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: genesis-global
+  cancel-in-progress: false
+jobs:
+  propose:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false && (github.event_name == 'schedule' || inputs.action == 'develop')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      proceed: ${{ steps.preflight.outputs.proceed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check whether an automatic cycle can run
+        id: preflight
+        env:
+          PROJECT: ${{ inputs.project }}
+          BRIEF: ${{ inputs.prompt }}
+        run: |
+          if [ -n "$PROJECT" ] || [ -n "$BRIEF" ] || [ "$(python -m genesis.core ready)" = true ]; then
+            echo 'proceed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'proceed=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generate candidate (no generated code execution)
+        if: steps.preflight.outputs.proceed == 'true'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GENESIS_MODEL: ${{ vars.GENESIS_MODEL || 'openrouter/free' }}
+          PROJECT: ${{ inputs.project }}
+          BRIEF: ${{ inputs.prompt }}
+          RUNTIME: ${{ inputs.runtime || 'web' }}
+        run: python -m genesis.core generate --out /tmp/proposal.json --project "$PROJECT" --prompt "$BRIEF" --runtime "$RUNTIME"
+      - uses: actions/upload-artifact@v4
+        if: steps.preflight.outputs.proceed == 'true'
+        with:
+          name: proposal
+          path: /tmp/proposal.json
+          retention-days: 1
+          if-no-files-found: error
+  qa:
+    needs: propose
+    if: needs.propose.outputs.proceed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: proposal
+          path: /tmp/genesis-proposal
+      - name: Install trusted browser harness only when needed
+        run: |
+          if python -c 'import json; p=json.load(open("/tmp/genesis-proposal/proposal.json")); raise SystemExit(0 if p.get("status")=="candidate" and p["project"]["runtime"]=="web" else 1)'; then
+            npm install --prefix /tmp/genesis-browser --ignore-scripts --no-audit --no-fund playwright@1.51.1 || true
+          fi
+      - name: Independent isolated execution (no AI key)
+        run: python -m genesis.quality --proposal /tmp/genesis-proposal/proposal.json --out /tmp/report.json --browser-lib /tmp/genesis-browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quality-report
+          path: /tmp/report.json
+          retention-days: 1
+          if-no-files-found: error
+  release:
+    needs: [propose, qa]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: proposal
+          path: /tmp/genesis-proposal
+      - uses: actions/download-artifact@v4
+        with:
+          name: quality-report
+          path: /tmp/genesis-report
+      - name: Record result and accept only matching validated proposal
+        run: |
+          python -m genesis.core publish --proposal /tmp/genesis-proposal/proposal.json --report /tmp/genesis-report/report.json
+          git config user.name 'genesis-engine[bot]'
+          git config user.email 'genesis-engine[bot]@users.noreply.github.com'
+          git add -- projects docs/status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Genesis: record development cycle'
+            git push origin HEAD:main
+          fi
+      - name: Immediately queue another cycle if resources permit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(python -m genesis.core ready)" = true ]; then
+            gh workflow run genesis.yml --ref main -f action=develop
+          fi
+  control:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false && github.event_name == 'workflow_dispatch' && (inputs.action == 'pause' || inputs.action == 'resume')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Change project state
+        env:
+          PROJECT: ${{ inputs.project }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          ACTIVE=false; if [ "$ACTION" = resume ]; then ACTIVE=true; fi
+          python -m genesis.core status --project "$PROJECT" --active "$ACTIVE"
+          git config user.name 'genesis-engine[bot]'
+          git config user.email 'genesis-engine[bot]@users.noreply.github.com'
+          git add -- projects docs/status.json
+          if ! git diff --cached --quiet; then git commit -m 'Genesis: update project control'; git push origin HEAD:main; fi
+      - name: Immediately queue another cycle if resources permit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(python -m genesis.core ready)" = true ]; then
+            gh workflow run genesis.yml --ref main -f action=develop
+          fi
