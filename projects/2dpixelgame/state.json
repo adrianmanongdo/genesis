@@ -1,12 +1,14 @@
 {
-  "attempt": 1,
+  "attempt": 2,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI",
     "Implement quest system and dialogue boxes",
     "Create a larger world map with scrolling",
     "Add equipment system with stat modifications",
-    "Polish UI/UX and add sound effects"
+    "Polish UI/UX and add sound effects",
+    "Add localStorage save/load",
+    "Add hit particle effects"
   ],
   "history": [
     {
@@ -63,7 +65,63 @@
           "Business Analyst"
         ]
       }
+    },
+    {
+      "attempt": 2,
+      "version": 0,
+      "time": "2026-12-10T03:10:55+00:00",
+      "status": "deferred",
+      "task": "Build a single-file index.html MVP: a pixel-art player with idle animation, left/right movement (keyboard + touch buttons), an attack action that damages a visible dummy enemy with a health bar, and a toggleable inventory UI. All graphics inline (SVG/CSS), no external libraries, responsive for desktop and mobile.",
+      "reason": "Provider/format error: JSONDecodeError",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Research Analyst"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Program Manager",
+          "Business Analyst",
+          "Research Analyst"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-10T02:50:57+00:00"
+  "last_attempt": "2026-12-10T03:10:55+00:00"
 }
