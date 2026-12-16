@@ -1,5 +1,5 @@
 {
-  "attempt": 12,
+  "attempt": 13,
   "version": 0,
   "backlog": [
     "Multiple enemy types with simple AI",
@@ -731,7 +731,65 @@
           "Refactoring Engineer"
         ]
       }
+    },
+    {
+      "attempt": 13,
+      "version": 0,
+      "time": "2026-12-16T14:12:20+00:00",
+      "status": "deferred",
+      "task": "",
+      "reason": "Provider/format error: JSONDecodeError",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 1,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Data Engineer",
+          "Refactoring Engineer",
+          "Creative Director"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Data Engineer",
+          "Refactoring Engineer",
+          "Creative Director"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-16T03:11:31+00:00"
+  "last_attempt": "2026-12-16T14:12:20+00:00"
 }
