@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-17",
-    "calls": 6,
-    "retry_after": "2026-12-17T15:45:19+00:00"
+    "calls": 8,
+    "retry_after": "2026-12-17T20:14:23+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 17,
-      "last_attempt": "2026-12-17T15:30:19+00:00",
+      "attempt": 18,
+      "last_attempt": "2026-12-17T19:59:23+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 17,
+        "attempt": 18,
         "version": 0,
-        "time": "2026-12-17T15:30:19+00:00",
+        "time": "2026-12-17T19:59:23+00:00",
         "status": "deferred",
-        "task": "Create a single-file index.html MVP (≤32KB) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit instead of instant change, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
+        "task": "Build the single-file index.html MVP (≤32000 bytes) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions/flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline, no external dependencies.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "VFX Designer",
             "Sound Designer",
-            "Narrative Designer"
+            "Narrative Designer",
+            "QA Lead"
           ],
           "build": [
             "Principal Architect",
@@ -66,7 +66,6 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "VFX Designer",
             "Sound Designer",
             "Narrative Designer"
           ]
@@ -80,9 +79,9 @@
         "localStorage save/load",
         "Hit particle effects and procedural sound effects",
         "Additional UI polish, accessibility labels, and keyboard focus management",
+        "Polish UI/UX and add sound effects",
         "Larger scrolling world map",
         "Hit particle effects and sound effects",
-        "Polish UI/UX and add sound effects",
         "Add CSS/SVG idle animation (vertical bob or frame cycle) and attack animation triggered by Space and touch button",
         "Reposition controls so touch buttons, attack button, and inventory button do not overlap; add @media breakpoints for portrait/landscape",
         "Make touch buttons support continuous movement via touchstart/touchend to match keyboard behavior",
@@ -108,64 +107,6 @@
         "Add visual health-bar transition or flash effect synced to attack timing instead of instant width changes."
       ],
       "history": [
-        {
-          "attempt": 8,
-          "version": 0,
-          "time": "2026-12-13T06:33:29+00:00",
-          "status": "deferred",
-          "task": "Complete the single-file index.html MVP: inline-SVG pixel-art player with idle and attack animation frames, arrow-key and continuous touch movement, a dedicated non-overlapping touch attack button (Space also attacks), a dummy enemy with an attack-synced health bar transition/flash and a game-over state, a toggleable inventory UI, and responsive portrait/landscape breakpoints — all inline SVG/CSS/JS, no external libraries, and the file must stay within 32000 bytes.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Database Engineer",
-              "API Engineer",
-              "Desktop Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Database Engineer",
-              "API Engineer",
-              "Desktop Engineer"
-            ]
-          }
-        },
         {
           "attempt": 9,
           "version": 0,
@@ -683,6 +624,63 @@
               "Game QA",
               "Technical Artist",
               "VFX Designer",
+              "Sound Designer",
+              "Narrative Designer"
+            ]
+          }
+        },
+        {
+          "attempt": 18,
+          "version": 0,
+          "time": "2026-12-17T19:59:23+00:00",
+          "status": "deferred",
+          "task": "Build the single-file index.html MVP (≤32000 bytes) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions/flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline, no external dependencies.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Sound Designer",
+              "Narrative Designer",
+              "QA Lead"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
               "Sound Designer",
               "Narrative Designer"
             ]
