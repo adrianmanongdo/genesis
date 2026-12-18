@@ -1,9 +1,8 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2026-12-17",
-    "calls": 10,
-    "retry_after": "2026-12-17T23:45:45+00:00"
+    "day": "2026-12-18",
+    "calls": 2
   },
   "projects": {
     "2dpixelgame": {
@@ -11,16 +10,16 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 19,
-      "last_attempt": "2026-12-17T23:30:45+00:00",
-      "status": "deferred",
+      "attempt": 20,
+      "last_attempt": "2026-12-18T02:40:43+00:00",
+      "status": "rejected",
       "last": {
-        "attempt": 19,
+        "attempt": 20,
         "version": 0,
-        "time": "2026-12-17T23:30:45+00:00",
-        "status": "deferred",
-        "task": "Create a single‑file index.html (≤32 KB) MVP with inline SVG pixel‑art player (idle 2‑frame loop, attack 3‑frame), keyboard arrow keys, continuous touch movement (touchstart/touchend), non‑overlapping touch attack button + Space attack, dummy enemy with health bar that transitions/flashes on hit, game‑over when HP=0, inventory UI toggle (I key or button), responsive CSS @media breakpoints for portrait/landscape, all code inline, no external libraries.",
-        "reason": "Incomplete model response",
+        "time": "2026-12-18T02:40:43+00:00",
+        "status": "rejected",
+        "task": "Create a single-file index.html MVP (≤32KB) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit instead of instant change, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
+        "reason": "Unsupported file: delete",
         "summary": "",
         "review": {},
         "qa": [],
@@ -35,9 +34,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Narrative Designer",
             "QA Lead",
-            "Functional Tester"
+            "Functional Tester",
+            "Regression Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -65,8 +64,7 @@
             "Release Manager",
             "Supply Chain Auditor",
             "Game QA",
-            "Technical Artist",
-            "Narrative Designer"
+            "Technical Artist"
           ]
         }
       },
@@ -113,64 +111,6 @@
         "Add hit particle effects and sound effects"
       ],
       "history": [
-        {
-          "attempt": 10,
-          "version": 0,
-          "time": "2026-12-14T10:03:33+00:00",
-          "status": "deferred",
-          "task": "Write a single-file index.html (≤32KB) containing a complete MVP: inline SVG pixel-art player sprite with idle (2-frame loop) and attack (3-frame) animations; keyboard arrow keys and continuous touch movement (touchstart/touchend); dedicated touch attack button (non-overlapping with movement controls and inventory button) plus Space key attack; a dummy enemy with health bar that transitions/flashes on hit; game-over state when enemy HP reaches 0; toggleable inventory UI (open/close with 'I' key or inventory button); responsive CSS with portrait/landscape breakpoints ensuring no overlap; all code inline, no external dependencies.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Desktop Engineer",
-              "Mobile Engineer",
-              "AI Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Desktop Engineer",
-              "Mobile Engineer",
-              "AI Engineer"
-            ]
-          }
-        },
         {
           "attempt": 11,
           "version": 0,
@@ -687,6 +627,61 @@
               "Game QA",
               "Technical Artist",
               "Narrative Designer"
+            ]
+          }
+        },
+        {
+          "attempt": 20,
+          "version": 0,
+          "time": "2026-12-18T02:40:43+00:00",
+          "status": "rejected",
+          "task": "Create a single-file index.html MVP (≤32KB) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit instead of instant change, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
+          "reason": "Unsupported file: delete",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist"
             ]
           }
         }
