@@ -1,5 +1,5 @@
 {
-  "attempt": 20,
+  "attempt": 21,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI.",
@@ -1208,7 +1208,63 @@
           "Technical Artist"
         ]
       }
+    },
+    {
+      "attempt": 21,
+      "version": 0,
+      "time": "2026-12-18T02:50:00+00:00",
+      "status": "deferred",
+      "task": "Create a single-file index.html (≤32KB) MVP with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Functional Tester",
+          "Regression Engineer",
+          "Automation Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Automation Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-18T02:40:43+00:00"
+  "last_attempt": "2026-12-18T02:50:00+00:00"
 }
