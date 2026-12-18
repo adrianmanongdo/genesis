@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-18",
-    "calls": 4,
-    "retry_after": "2026-12-18T03:05:00+00:00"
+    "calls": 5,
+    "retry_after": "2026-12-18T15:43:45+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 21,
-      "last_attempt": "2026-12-18T02:50:00+00:00",
+      "attempt": 22,
+      "last_attempt": "2026-12-18T15:28:45+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 21,
+        "attempt": 22,
         "version": 0,
-        "time": "2026-12-18T02:50:00+00:00",
+        "time": "2026-12-18T15:28:45+00:00",
         "status": "deferred",
-        "task": "Create a single-file index.html (≤32KB) MVP with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
+        "task": "",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
         "qa": [],
-        "calls": 2,
+        "calls": 1,
         "panels": {
           "plan": [
             "Product Director",
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Functional Tester",
             "Regression Engineer",
-            "Automation Engineer"
+            "Automation Engineer",
+            "Exploratory Tester"
           ],
           "build": [
             "Principal Architect",
@@ -66,7 +66,8 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Automation Engineer"
+            "Automation Engineer",
+            "Exploratory Tester"
           ]
         }
       },
@@ -113,64 +114,6 @@
         "Add hit particle effects and sound effects"
       ],
       "history": [
-        {
-          "attempt": 12,
-          "version": 0,
-          "time": "2026-12-16T03:11:31+00:00",
-          "status": "deferred",
-          "task": "Build a single-file index.html MVP (≤32KB) with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions/flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI (I key or inventory button), and responsive CSS with portrait/landscape breakpoints; all code inline, no external dependencies.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "AI Engineer",
-              "Data Engineer",
-              "Refactoring Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "AI Engineer",
-              "Data Engineer",
-              "Refactoring Engineer"
-            ]
-          }
-        },
         {
           "attempt": 13,
           "version": 0,
@@ -682,6 +625,63 @@
               "Game QA",
               "Technical Artist",
               "Automation Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 22,
+          "version": 0,
+          "time": "2026-12-18T15:28:45+00:00",
+          "status": "deferred",
+          "task": "",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 1,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Regression Engineer",
+              "Automation Engineer",
+              "Exploratory Tester"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Automation Engineer",
+              "Exploratory Tester"
             ]
           }
         }
