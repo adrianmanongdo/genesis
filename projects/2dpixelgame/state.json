@@ -1,5 +1,5 @@
 {
-  "attempt": 23,
+  "attempt": 24,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI.",
@@ -1379,7 +1379,64 @@
           "Compatibility Tester"
         ]
       }
+    },
+    {
+      "attempt": 24,
+      "version": 0,
+      "time": "2026-12-19T08:31:42+00:00",
+      "status": "deferred",
+      "task": "",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 1,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Exploratory Tester",
+          "Compatibility Tester",
+          "Performance Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Exploratory Tester",
+          "Compatibility Tester"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-18T23:32:53+00:00"
+  "last_attempt": "2026-12-19T08:31:42+00:00"
 }
