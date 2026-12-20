@@ -1,14 +1,18 @@
 {
-  "attempt": 33,
+  "attempt": 34,
   "version": 0,
   "backlog": [
     "Quest system and dialogue boxes",
     "Larger scrolling world map with camera follow",
     "Equipment system that modifies player stats",
     "Hit particle effects and procedural sound effects",
-    "Additional enemy types with simple AI",
+    "Additional enemy types with simple AI (ranged, boss variants)",
     "More UI polish, accessibility refinements, and keyboard focus management",
     "Multiple save slots and export/import of save files",
+    "Walk/hurt/death animation states and multi-frame sprite refinements",
+    "Title screen, settings panel, and sound toggle",
+    "Procedural tiles or dungeon generation for exploration depth",
+    "Additional enemy types with simple AI",
     "Polish UI/UX with accessibility labels and keyboard focus management",
     "Implement a proper multi-frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
     "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
@@ -37,71 +41,9 @@
     "Add equipment system that modifies player stats.",
     "Implement localStorage save/load for game state.",
     "Add hit particle effects and procedural sound effects.",
-    "Polish UI/UX with accessibility labels and keyboard focus management.",
-    "Add more enemy types with simple AI.",
-    "Develop larger world map and camera mechanics.",
-    "Implement a proper multi-frame pixel-art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
-    "Redesign the health bar as a separate overlay element with smooth width transition and a flash synchronized to the attack frame."
+    "Polish UI/UX with accessibility labels and keyboard focus management."
   ],
   "history": [
-    {
-      "attempt": 9,
-      "version": 0,
-      "time": "2026-12-13T22:08:36+00:00",
-      "status": "deferred",
-      "task": "",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 1,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "API Engineer",
-          "Desktop Engineer",
-          "Mobile Engineer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "API Engineer",
-          "Desktop Engineer",
-          "Mobile Engineer"
-        ]
-      }
-    },
     {
       "attempt": 10,
       "version": 0,
@@ -1496,7 +1438,64 @@
           "Compliance Reviewer"
         ]
       }
+    },
+    {
+      "attempt": 34,
+      "version": 0,
+      "time": "2026-12-20T22:55:57+00:00",
+      "status": "deferred",
+      "task": "Build single-file index.html MVP 2D pixel-art RPG: inline SVG player sprite with 2-frame looping idle bob and 3 attack frames scheduled via CSS/JS frame scheduling, grid exploration with corrected arrow-key mapping (ArrowUp moves up, ArrowDown moves down), Space/touch attack with hit detection in game coordinates synchronized to the attack frame timeline, enemy HP reaching zero reliably, health-bar overlay with smooth width transition and attack-synced flash, game-over state with clean restart that resets all state, toggleable inventory overlay (I key or inventory button, placeholder slots), continuous touch direction buttons with non-overlapping attack/inventory buttons, portrait/landscape @media breakpoints, localStorage save/load, accessibility labels and keyboard focus management; no external dependencies; meaningful content on desktop and mobile. This repairs attempts 31-33 which were deferred for incomplete responses.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Supply Chain Auditor",
+          "Compliance Reviewer",
+          "Observability Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Compliance Reviewer",
+          "Observability Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-20T19:40:17+00:00"
+  "last_attempt": "2026-12-20T22:55:57+00:00"
 }
