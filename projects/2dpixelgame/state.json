@@ -1,7 +1,13 @@
 {
-  "attempt": 28,
+  "attempt": 29,
   "version": 0,
   "backlog": [
+    "Quest system and dialogue boxes",
+    "Larger scrolling world map with camera follow",
+    "Equipment system that modifies player stats",
+    "Hit particle effects and procedural sound effects",
+    "Additional enemy types with simple AI",
+    "Polish UI/UX with accessibility labels and keyboard focus management",
     "Implement quest system and dialogue boxes.",
     "Create larger scrolling world map with camera follow.",
     "Add equipment system that modifies player stats.",
@@ -29,78 +35,15 @@
     "Replace solid rects with inline SVG pixel‑art sprite sheets or defined animation frames for player idle/attack states.",
     "Add visual health‑bar transition or flash effect synced to attack timing instead of instant width changes.",
     "Multiple enemy types with simple AI",
-    "Quest system and dialogue boxes",
-    "Larger scrolling world map with camera follow",
     "Equipment system with stat modifications",
     "localStorage save/load",
-    "Hit particle effects and procedural sound effects",
     "Additional UI polish, accessibility labels, and keyboard focus management",
     "Polish UI/UX and add sound effects",
     "Larger scrolling world map",
     "Hit particle effects and sound effects",
-    "Add CSS/SVG idle animation (vertical bob or frame cycle) and attack animation triggered by Space and touch button",
-    "Reposition controls so touch buttons, attack button, and inventory button do not overlap; add @media breakpoints for portrait/landscape",
-    "Make touch buttons support continuous movement via touchstart/touchend to match keyboard behavior",
-    "Add hit feedback synchronized to attack frames and a game-over state when enemy HP reaches zero"
+    "Add CSS/SVG idle animation (vertical bob or frame cycle) and attack animation triggered by Space and touch button"
   ],
   "history": [
-    {
-      "attempt": 4,
-      "version": 0,
-      "time": "2026-12-11T08:40:32+00:00",
-      "status": "deferred",
-      "task": "Deliver single-file index.html MVP: pixel-art player with idle/attack animations, keyboard/touch movement, combat with enemy health bar, and toggleable inventory UI. All graphics inline SVG/CSS, no external libraries, responsive on desktop and mobile.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Research Analyst",
-          "Technical Writer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Research Analyst",
-          "Technical Writer",
-          "Principal Architect"
-        ]
-      }
-    },
     {
       "attempt": 5,
       "version": 0,
@@ -1518,7 +1461,65 @@
           "DevOps Engineer"
         ]
       }
+    },
+    {
+      "attempt": 29,
+      "version": 0,
+      "time": "2026-12-20T00:07:22+00:00",
+      "status": "deferred",
+      "task": "Create a minimal but functional 2D pixel-art RPG MVP with core systems: player sprite with idle/attack animations, combat, health bar with synchronized flash, inventory, save/load, and responsive controls",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Reliability Engineer",
+          "DevOps Engineer",
+          "Site Reliability Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Reliability Engineer",
+          "DevOps Engineer",
+          "Site Reliability Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-19T21:46:21+00:00"
+  "last_attempt": "2026-12-20T00:07:22+00:00"
 }
