@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-20",
-    "calls": 5,
-    "retry_after": "2026-12-20T10:44:30+00:00"
+    "calls": 7,
+    "retry_after": "2026-12-20T16:04:44+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 31,
-      "last_attempt": "2026-12-20T10:29:30+00:00",
+      "attempt": 32,
+      "last_attempt": "2026-12-20T15:49:44+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 31,
+        "attempt": 32,
         "version": 0,
-        "time": "2026-12-20T10:29:30+00:00",
+        "time": "2026-12-20T15:49:44+00:00",
         "status": "deferred",
-        "task": "",
+        "task": "Build a single-file index.html MVP 2D pixel-art RPG with inline SVG player sprite sheets (idle bob cycle and attack frames), grid-based exploration, real-time combat with enemy HP, health-bar overlay with smooth width transition and attack-synced flash, toggleable inventory panel (I key/button) with placeholder slots, localStorage save/load, responsive keyboard and continuous touch controls without overlapping buttons, portrait/landscape CSS breakpoints, accessibility labels and focus management, game-over state with full reset restart, and no external dependencies.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
         "qa": [],
-        "calls": 1,
+        "calls": 2,
         "panels": {
           "plan": [
             "Product Director",
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Site Reliability Engineer",
             "Release Manager",
-            "Cost Controller"
+            "Cost Controller",
+            "Supply Chain Auditor"
           ],
           "build": [
             "Principal Architect",
@@ -66,7 +66,6 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Site Reliability Engineer",
             "Cost Controller"
           ]
         }
@@ -77,6 +76,8 @@
         "Equipment system that modifies player stats",
         "Hit particle effects and procedural sound effects",
         "Additional enemy types with simple AI",
+        "More UI polish, accessibility refinements, and keyboard focus management",
+        "Multiple save slots and export/import of save files",
         "Polish UI/UX with accessibility labels and keyboard focus management",
         "Implement quest system and dialogue boxes.",
         "Create larger scrolling world map with camera follow.",
@@ -109,68 +110,9 @@
         "localStorage save/load",
         "Additional UI polish, accessibility labels, and keyboard focus management",
         "Polish UI/UX and add sound effects",
-        "Larger scrolling world map",
-        "Hit particle effects and sound effects",
-        "Add CSS/SVG idle animation (vertical bob or frame cycle) and attack animation triggered by Space and touch button"
+        "Larger scrolling world map"
       ],
       "history": [
-        {
-          "attempt": 22,
-          "version": 0,
-          "time": "2026-12-18T15:28:45+00:00",
-          "status": "deferred",
-          "task": "",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 1,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Regression Engineer",
-              "Automation Engineer",
-              "Exploratory Tester"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Automation Engineer",
-              "Exploratory Tester"
-            ]
-          }
-        },
         {
           "attempt": 23,
           "version": 0,
@@ -704,6 +646,62 @@
               "Game QA",
               "Technical Artist",
               "Site Reliability Engineer",
+              "Cost Controller"
+            ]
+          }
+        },
+        {
+          "attempt": 32,
+          "version": 0,
+          "time": "2026-12-20T15:49:44+00:00",
+          "status": "deferred",
+          "task": "Build a single-file index.html MVP 2D pixel-art RPG with inline SVG player sprite sheets (idle bob cycle and attack frames), grid-based exploration, real-time combat with enemy HP, health-bar overlay with smooth width transition and attack-synced flash, toggleable inventory panel (I key/button) with placeholder slots, localStorage save/load, responsive keyboard and continuous touch controls without overlapping buttons, portrait/landscape CSS breakpoints, accessibility labels and focus management, game-over state with full reset restart, and no external dependencies.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Release Manager",
+              "Cost Controller",
+              "Supply Chain Auditor"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
               "Cost Controller"
             ]
           }
