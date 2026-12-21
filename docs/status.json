@@ -2,8 +2,7 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-21",
-    "calls": 4,
-    "retry_after": "2026-12-21T08:58:02+00:00"
+    "calls": 6
   },
   "projects": {
     "2dpixelgame": {
@@ -11,16 +10,16 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 36,
-      "last_attempt": "2026-12-21T08:43:02+00:00",
-      "status": "deferred",
+      "attempt": 37,
+      "last_attempt": "2026-12-21T18:18:29+00:00",
+      "status": "rejected",
       "last": {
-        "attempt": 36,
+        "attempt": 37,
         "version": 0,
-        "time": "2026-12-21T08:43:02+00:00",
-        "status": "deferred",
-        "task": "Create a single‑file index.html 2D pixel‑art RPG MVP with inline SVG player sprite (2‑frame idle bob, 3 attack frames), grid‑based exploration, real‑time combat with health‑bar overlay that smoothly transitions and flashes on attack, toggleable inventory panel, localStorage save/load, responsive keyboard and continuous touch controls, portrait/landscape CSS breakpoints, accessibility labels and focus management, and a game‑over state that resets the game.",
-        "reason": "Incomplete model response",
+        "time": "2026-12-21T18:18:29+00:00",
+        "status": "rejected",
+        "task": "Implement core MVP of 2D pixel-art RPG with player animations, combat, inventory, save/load, and responsive controls",
+        "reason": "Unsupported file: delete",
         "summary": "",
         "review": {},
         "qa": [],
@@ -35,7 +34,6 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Observability Engineer",
             "Configuration Manager"
           ],
           "build": [
@@ -65,9 +63,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Observability Engineer",
             "Configuration Manager",
-            "Product Director"
+            "Product Director",
+            "Program Manager"
           ]
         }
       },
@@ -78,12 +76,12 @@
         "Hit particle effects and procedural sound effects",
         "Additional enemy types with simple AI (ranged, boss variants)",
         "Multiple save slots and export/import of save files",
-        "Walk/hurt/death animation states and multi‑frame sprite refinements",
-        "Title screen, settings panel, and sound toggle",
-        "Procedural tiles or dungeon generation for exploration depth",
         "More UI polish, accessibility refinements, and keyboard focus management",
+        "Procedural tiles or dungeon generation for exploration depth",
         "Additional enemy types with simple AI",
         "Polish UI/UX with accessibility labels and keyboard focus management",
+        "Walk/hurt/death animation states and multi‑frame sprite refinements",
+        "Title screen, settings panel, and sound toggle",
         "Implement a proper multi‑frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
         "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
         "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline (e.g., using requestAnimationFrame or frame indices).",
@@ -114,63 +112,6 @@
         "Equipment system with stat modifications"
       ],
       "history": [
-        {
-          "attempt": 27,
-          "version": 0,
-          "time": "2026-12-19T18:46:24+00:00",
-          "status": "deferred",
-          "task": "Implement a proper multi-frame pixel-art player sprite with two idle frames (looping) and three attack frames, bind animations via CSS/JS frame scheduling, fix arrow key direction mapping, and synchronize attack animation with hit detection, health bar width transition, and hit flash.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Security Engineer",
-              "Privacy Engineer",
-              "Reliability Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Privacy Engineer",
-              "Reliability Engineer"
-            ]
-          }
-        },
         {
           "attempt": 28,
           "version": 0,
@@ -683,6 +624,62 @@
               "Observability Engineer",
               "Configuration Manager",
               "Product Director"
+            ]
+          }
+        },
+        {
+          "attempt": 37,
+          "version": 0,
+          "time": "2026-12-21T18:18:29+00:00",
+          "status": "rejected",
+          "task": "Implement core MVP of 2D pixel-art RPG with player animations, combat, inventory, save/load, and responsive controls",
+          "reason": "Unsupported file: delete",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Configuration Manager"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Configuration Manager",
+              "Product Director",
+              "Program Manager"
             ]
           }
         }
