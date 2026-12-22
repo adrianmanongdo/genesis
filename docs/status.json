@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2026-12-21",
-    "calls": 8,
-    "retry_after": "2026-12-21T18:43:52+00:00"
+    "day": "2026-12-22",
+    "calls": 2,
+    "retry_after": "2026-12-22T00:59:18+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 38,
-      "last_attempt": "2026-12-21T18:28:52+00:00",
+      "attempt": 39,
+      "last_attempt": "2026-12-22T00:44:18+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 38,
+        "attempt": 39,
         "version": 0,
-        "time": "2026-12-21T18:28:52+00:00",
+        "time": "2026-12-22T00:44:18+00:00",
         "status": "deferred",
-        "task": "Build single-file index.html MVP 2D pixel-art RPG with core systems",
+        "task": "Create single-file index.html 2D pixel-art RPG MVP with inline SVG player sprite (2-frame idle bob, 3 attack frames), grid-based exploration, real-time combat with health-bar overlay that smoothly transitions and flashes on attack, toggleable inventory panel, localStorage save/load, responsive keyboard and continuous touch controls, portrait/landscape CSS breakpoints, accessibility labels and focus management, and a game-over state that resets all game state.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -34,7 +34,8 @@
             "Game Engineer",
             "Pixel Artist",
             "Character Artist",
-            "Animator"
+            "Animator",
+            "Research Analyst"
           ],
           "build": [
             "Principal Architect",
@@ -63,9 +64,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Product Director",
             "Program Manager",
-            "Business Analyst"
+            "Business Analyst",
+            "Research Analyst"
           ]
         }
       },
@@ -74,6 +75,11 @@
         "Larger scrolling world map with camera follow",
         "Equipment system that modifies player stats",
         "Hit particle effects and procedural sound effects",
+        "Additional enemy types with simple AI (ranged, boss variants)",
+        "Multiple save slots and export/import of save files",
+        "More UI polish, accessibility refinements, and keyboard focus management",
+        "Procedural tiles or dungeon generation for exploration depth",
+        "Title screen, settings panel, and sound toggle",
         "Additional enemy types with simple AI",
         "Multiple save slots and export/import",
         "More UI polish and accessibility refinements",
@@ -81,13 +87,8 @@
         "Title screen, settings panel, sound toggle",
         "Walk/hurt/death animation states",
         "Multi-frame sprite refinements",
-        "Additional enemy types with simple AI (ranged, boss variants)",
-        "Multiple save slots and export/import of save files",
-        "More UI polish, accessibility refinements, and keyboard focus management",
-        "Procedural tiles or dungeon generation for exploration depth",
         "Polish UI/UX with accessibility labels and keyboard focus management",
         "Walk/hurt/death animation states and multi‑frame sprite refinements",
-        "Title screen, settings panel, and sound toggle",
         "Implement a proper multi‑frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
         "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
         "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline (e.g., using requestAnimationFrame or frame indices).",
@@ -112,64 +113,6 @@
         "Reposition controls so touch buttons, attack button, and inventory button do not overlap; add @media breakpoints for portrait/landscape."
       ],
       "history": [
-        {
-          "attempt": 29,
-          "version": 0,
-          "time": "2026-12-20T00:07:22+00:00",
-          "status": "deferred",
-          "task": "Create a minimal but functional 2D pixel-art RPG MVP with core systems: player sprite with idle/attack animations, combat, health bar with synchronized flash, inventory, save/load, and responsive controls",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Reliability Engineer",
-              "DevOps Engineer",
-              "Site Reliability Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Reliability Engineer",
-              "DevOps Engineer",
-              "Site Reliability Engineer"
-            ]
-          }
-        },
         {
           "attempt": 30,
           "version": 0,
@@ -677,6 +620,62 @@
               "Product Director",
               "Program Manager",
               "Business Analyst"
+            ]
+          }
+        },
+        {
+          "attempt": 39,
+          "version": 0,
+          "time": "2026-12-22T00:44:18+00:00",
+          "status": "deferred",
+          "task": "Create single-file index.html 2D pixel-art RPG MVP with inline SVG player sprite (2-frame idle bob, 3 attack frames), grid-based exploration, real-time combat with health-bar overlay that smoothly transitions and flashes on attack, toggleable inventory panel, localStorage save/load, responsive keyboard and continuous touch controls, portrait/landscape CSS breakpoints, accessibility labels and focus management, and a game-over state that resets all game state.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Research Analyst"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Program Manager",
+              "Business Analyst",
+              "Research Analyst"
             ]
           }
         }
