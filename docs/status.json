@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-23",
-    "calls": 2,
-    "retry_after": "2026-12-23T01:11:35+00:00"
+    "calls": 4,
+    "retry_after": "2026-12-23T06:53:02+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,16 +11,16 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 44,
-      "last_attempt": "2026-12-23T00:56:35+00:00",
+      "attempt": 45,
+      "last_attempt": "2026-12-23T06:38:02+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 44,
+        "attempt": 45,
         "version": 0,
-        "time": "2026-12-23T00:56:35+00:00",
+        "time": "2026-12-23T06:38:02+00:00",
         "status": "deferred",
-        "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
-        "reason": "Incomplete model response",
+        "task": "Implement a proper multi-frame pixel-art player sprite as inline SVG with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double-fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
+        "reason": "Provider/format error: JSONDecodeError",
         "summary": "",
         "review": {},
         "qa": [],
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Backend Engineer",
             "Database Engineer",
-            "API Engineer"
+            "API Engineer",
+            "Desktop Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Backend Engineer",
             "Database Engineer",
-            "API Engineer"
+            "API Engineer",
+            "Desktop Engineer"
           ]
         }
       },
@@ -83,6 +83,8 @@
         "Procedural tiles or dungeon generation for exploration depth",
         "Title screen, settings panel, and sound toggle",
         "Walk/hurt/death animation states and multi‑frame sprite refinements",
+        "LocalStorage save/load for game state",
+        "Implement hit detection using game coordinates (not SVG bounding rects) and ensure enemy HP reaches zero reliably with clean game-over and restart",
         "Polish UI/UX with accessibility labels and keyboard focus management",
         "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down",
         "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline",
@@ -110,69 +112,9 @@
         "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle.",
         "Prevent double-fire from touchstart and click on the attack button.",
         "Verify no external animation libraries are used.",
-        "Walk/hurt/death animation states and multi-frame sprite refinements",
-        "Multi-frame sprite refinements beyond initial 2+3 frames",
-        "Walk/hurt/death animation states"
+        "Walk/hurt/death animation states and multi-frame sprite refinements"
       ],
       "history": [
-        {
-          "attempt": 35,
-          "version": 0,
-          "time": "2026-12-21T02:02:20+00:00",
-          "status": "deferred",
-          "task": "Build a single-file index.html MVP 2D pixel-art RPG with inline SVG player sprite sheets (two idle frames with looping vertical bob, three attack frames), grid-based exploration, real-time combat with enemy HP, health-bar overlay with smooth width transition and attack-synced flash, toggleable inventory panel (I key or inventory button) with placeholder slots, localStorage save/load, responsive keyboard and continuous touch controls without overlapping buttons, portrait/landscape CSS breakpoints, accessibility labels and focus management, game-over state with clean restart that resets all state, and no external dependencies.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Compliance Reviewer",
-              "Observability Engineer",
-              "Configuration Manager"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Compliance Reviewer",
-              "Observability Engineer",
-              "Configuration Manager"
-            ]
-          }
-        },
         {
           "attempt": 36,
           "version": 0,
@@ -698,6 +640,64 @@
               "Backend Engineer",
               "Database Engineer",
               "API Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 45,
+          "version": 0,
+          "time": "2026-12-23T06:38:02+00:00",
+          "status": "deferred",
+          "task": "Implement a proper multi-frame pixel-art player sprite as inline SVG with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double-fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
+          "reason": "Provider/format error: JSONDecodeError",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Database Engineer",
+              "API Engineer",
+              "Desktop Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Database Engineer",
+              "API Engineer",
+              "Desktop Engineer"
             ]
           }
         }
