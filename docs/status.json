@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-23",
-    "calls": 6,
-    "retry_after": "2026-12-23T14:34:26+00:00"
+    "calls": 8,
+    "retry_after": "2026-12-23T20:18:45+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 46,
-      "last_attempt": "2026-12-23T14:19:26+00:00",
+      "attempt": 47,
+      "last_attempt": "2026-12-23T20:03:45+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 46,
+        "attempt": 47,
         "version": 0,
-        "time": "2026-12-23T14:19:26+00:00",
+        "time": "2026-12-23T20:03:45+00:00",
         "status": "deferred",
-        "task": "Implement a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
+        "task": "Create a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps, trigger attacks with Space key and attack button, prevent double‑fire from rapid click/touch, and ensure UI controls (direction buttons, attack button, inventory toggle) do not overlap in portrait and landscape CSS breakpoints.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "API Engineer",
             "Desktop Engineer",
-            "Mobile Engineer"
+            "Mobile Engineer",
+            "AI Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "API Engineer",
             "Desktop Engineer",
-            "Mobile Engineer"
+            "Mobile Engineer",
+            "AI Engineer"
           ]
         }
       },
@@ -115,62 +115,6 @@
         "Verify no external animation libraries are used."
       ],
       "history": [
-        {
-          "attempt": 37,
-          "version": 0,
-          "time": "2026-12-21T18:18:29+00:00",
-          "status": "rejected",
-          "task": "Implement core MVP of 2D pixel-art RPG with player animations, combat, inventory, save/load, and responsive controls",
-          "reason": "Unsupported file: delete",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Configuration Manager"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Configuration Manager",
-              "Product Director",
-              "Program Manager"
-            ]
-          }
-        },
         {
           "attempt": 38,
           "version": 0,
@@ -699,6 +643,64 @@
               "API Engineer",
               "Desktop Engineer",
               "Mobile Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 47,
+          "version": 0,
+          "time": "2026-12-23T20:03:45+00:00",
+          "status": "deferred",
+          "task": "Create a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps, trigger attacks with Space key and attack button, prevent double‑fire from rapid click/touch, and ensure UI controls (direction buttons, attack button, inventory toggle) do not overlap in portrait and landscape CSS breakpoints.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Desktop Engineer",
+              "Mobile Engineer",
+              "AI Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Desktop Engineer",
+              "Mobile Engineer",
+              "AI Engineer"
             ]
           }
         }

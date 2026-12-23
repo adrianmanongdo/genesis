@@ -1,5 +1,5 @@
 {
-  "attempt": 46,
+  "attempt": 47,
   "version": 0,
   "backlog": [
     "Quest system and dialogue boxes",
@@ -44,63 +44,6 @@
     "Verify no external animation libraries are used."
   ],
   "history": [
-    {
-      "attempt": 22,
-      "version": 0,
-      "time": "2026-12-18T15:28:45+00:00",
-      "status": "deferred",
-      "task": "",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 1,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Regression Engineer",
-          "Automation Engineer",
-          "Exploratory Tester"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Automation Engineer",
-          "Exploratory Tester"
-        ]
-      }
-    },
     {
       "attempt": 23,
       "version": 0,
@@ -1509,7 +1452,65 @@
           "Mobile Engineer"
         ]
       }
+    },
+    {
+      "attempt": 47,
+      "version": 0,
+      "time": "2026-12-23T20:03:45+00:00",
+      "status": "deferred",
+      "task": "Create a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps, trigger attacks with Space key and attack button, prevent double‑fire from rapid click/touch, and ensure UI controls (direction buttons, attack button, inventory toggle) do not overlap in portrait and landscape CSS breakpoints.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Desktop Engineer",
+          "Mobile Engineer",
+          "AI Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Desktop Engineer",
+          "Mobile Engineer",
+          "AI Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-23T14:19:26+00:00"
+  "last_attempt": "2026-12-23T20:03:45+00:00"
 }
