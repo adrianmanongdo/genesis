@@ -1,5 +1,5 @@
 {
-  "attempt": 45,
+  "attempt": 46,
   "version": 0,
   "backlog": [
     "Quest system and dialogue boxes",
@@ -13,7 +13,7 @@
     "Title screen, settings panel, and sound toggle",
     "Walk/hurt/death animation states and multi‑frame sprite refinements",
     "LocalStorage save/load for game state",
-    "Implement hit detection using game coordinates (not SVG bounding rects) and ensure enemy HP reaches zero reliably with clean game-over and restart",
+    "Implement hit detection using game coordinates (not SVG bounding rects) and ensure enemy HP reaches zero reliably with clean game‑over and restart",
     "Polish UI/UX with accessibility labels and keyboard focus management",
     "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down",
     "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline",
@@ -32,6 +32,7 @@
     "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform",
     "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle",
     "Prevent double-fire from touchstart and click on the attack button",
+    "Implement hit detection using game coordinates (not SVG bounding rects) and ensure enemy HP reaches zero reliably with clean game-over and restart",
     "Verify no external animation libraries are used",
     "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
     "Create a toggleable inventory panel (e.g., overlay) shown/hidden by I key or inventory button, with placeholder slots.",
@@ -40,66 +41,9 @@
     "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform.",
     "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle.",
     "Prevent double-fire from touchstart and click on the attack button.",
-    "Verify no external animation libraries are used.",
-    "Walk/hurt/death animation states and multi-frame sprite refinements"
+    "Verify no external animation libraries are used."
   ],
   "history": [
-    {
-      "attempt": 21,
-      "version": 0,
-      "time": "2026-12-18T02:50:00+00:00",
-      "status": "deferred",
-      "task": "Create a single-file index.html (≤32KB) MVP with inline SVG pixel-art player sprite (idle 2-frame loop, attack 3-frame), keyboard arrow keys and continuous touch movement via touchstart/touchend, dedicated non-overlapping touch attack button plus Space key attack, dummy enemy with health bar that transitions width and flashes on hit, game-over state when enemy HP reaches 0, toggleable inventory UI via I key or inventory button, and responsive CSS with portrait/landscape breakpoints; all code inline and no external dependencies.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Functional Tester",
-          "Regression Engineer",
-          "Automation Engineer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Automation Engineer"
-        ]
-      }
-    },
     {
       "attempt": 22,
       "version": 0,
@@ -1507,7 +1451,65 @@
           "Desktop Engineer"
         ]
       }
+    },
+    {
+      "attempt": 46,
+      "version": 0,
+      "time": "2026-12-23T14:19:26+00:00",
+      "status": "deferred",
+      "task": "Implement a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "API Engineer",
+          "Desktop Engineer",
+          "Mobile Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "API Engineer",
+          "Desktop Engineer",
+          "Mobile Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-23T06:38:02+00:00"
+  "last_attempt": "2026-12-23T14:19:26+00:00"
 }
