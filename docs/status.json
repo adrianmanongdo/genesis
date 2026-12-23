@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2026-12-22",
-    "calls": 12,
-    "retry_after": "2026-12-22T21:13:29+00:00"
+    "day": "2026-12-23",
+    "calls": 2,
+    "retry_after": "2026-12-23T01:11:35+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 43,
-      "last_attempt": "2026-12-22T20:58:29+00:00",
+      "attempt": 44,
+      "last_attempt": "2026-12-23T00:56:35+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 43,
+        "attempt": 44,
         "version": 0,
-        "time": "2026-12-22T20:58:29+00:00",
+        "time": "2026-12-23T00:56:35+00:00",
         "status": "deferred",
-        "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, and implement animation scheduling via requestAnimationFrame or CSS steps() so that the idle animation runs by default and the attack animation is triggered by the Space key and the attack button, with double‑fire prevention.",
+        "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
         "reason": "Incomplete model response",
-        "summary": "Added inline SVG player sprite with exactly two idle frames (vertical bob) and three attack frames, implemented idle looping via setInterval, attack triggering via Space key and attack button with double‑fire prevention, and ensured no external libraries are used. Adjusted layout with portrait/landscape CSS breakpoints and positioned controls to avoid overlap.",
+        "summary": "",
         "review": {},
         "qa": [],
-        "calls": 3,
+        "calls": 2,
         "panels": {
           "plan": [
             "Product Director",
@@ -36,7 +36,8 @@
             "Character Artist",
             "Animator",
             "Backend Engineer",
-            "Database Engineer"
+            "Database Engineer",
+            "API Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -65,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Principal Architect",
             "Backend Engineer",
-            "Database Engineer"
+            "Database Engineer",
+            "API Engineer"
           ]
         }
       },
@@ -83,10 +84,10 @@
         "Title screen, settings panel, and sound toggle",
         "Walk/hurt/death animation states and multi‑frame sprite refinements",
         "Polish UI/UX with accessibility labels and keyboard focus management",
-        "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
+        "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down",
         "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline",
         "Redesign the health bar as a separate overlay element with smooth width transition and a flash synchronized to the attack frame timeline",
-        "Create a toggleable inventory panel (e.g., overlay) shown/hidden by I key or inventory button, with placeholder slots.",
+        "Create a toggleable inventory panel (e.g., overlay) shown/hidden by I key or inventory button, with placeholder slots",
         "Add explicit portrait and landscape breakpoints in CSS and ensure attack/inventory buttons do not overlap direction buttons",
         "Improve hit detection (using game coordinates rather than SVG bounding rects) and ensure enemy HP reaches zero reliably, with a clean game‑over state and restart that resets all state",
         "Add multiple enemy types with simple AI",
@@ -95,6 +96,14 @@
         "Implement hit particle effects and procedural sound effects",
         "Polish UI/UX: add accessibility labels, keyboard focus management, and additional UI polish",
         "Create larger scrolling world map with camera follow",
+        "Implement a proper multi‑frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling",
+        "Refactor the inline SVG to contain exactly two idle frame elements and exactly three attack frame elements using procedural SVG shapes",
+        "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform",
+        "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle",
+        "Prevent double-fire from touchstart and click on the attack button",
+        "Verify no external animation libraries are used",
+        "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down.",
+        "Create a toggleable inventory panel (e.g., overlay) shown/hidden by I key or inventory button, with placeholder slots.",
         "Implement a proper multi‑frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
         "Refactor the inline SVG to contain exactly two idle frame elements and exactly three attack frame elements using procedural SVG shapes.",
         "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform.",
@@ -103,74 +112,9 @@
         "Verify no external animation libraries are used.",
         "Walk/hurt/death animation states and multi-frame sprite refinements",
         "Multi-frame sprite refinements beyond initial 2+3 frames",
-        "Walk/hurt/death animation states",
-        "Multi-frame sprite refinements",
-        "Improve hit detection (using game coordinates rather than SVG bounding rects) and ensure enemy HP reaches zero reliably, with a clean game-over state and restart that resets all state",
-        "Additional enemy types with simple AI",
-        "Multiple save slots and export/import",
-        "More UI polish and accessibility refinements",
-        "Procedural tiles/dungeon generation",
-        "Title screen, settings panel, sound toggle",
-        "Implement attack animation frames and synchronize hit detection, health bar width transition, and hit flash to the attack frame timeline (e.g., using requestAnimationFrame or frame indices)."
+        "Walk/hurt/death animation states"
       ],
       "history": [
-        {
-          "attempt": 34,
-          "version": 0,
-          "time": "2026-12-20T22:55:57+00:00",
-          "status": "deferred",
-          "task": "Build single-file index.html MVP 2D pixel-art RPG: inline SVG player sprite with 2-frame looping idle bob and 3 attack frames scheduled via CSS/JS frame scheduling, grid exploration with corrected arrow-key mapping (ArrowUp moves up, ArrowDown moves down), Space/touch attack with hit detection in game coordinates synchronized to the attack frame timeline, enemy HP reaching zero reliably, health-bar overlay with smooth width transition and attack-synced flash, game-over state with clean restart that resets all state, toggleable inventory overlay (I key or inventory button, placeholder slots), continuous touch direction buttons with non-overlapping attack/inventory buttons, portrait/landscape @media breakpoints, localStorage save/load, accessibility labels and keyboard focus management; no external dependencies; meaningful content on desktop and mobile. This repairs attempts 31-33 which were deferred for incomplete responses.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Supply Chain Auditor",
-              "Compliance Reviewer",
-              "Observability Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Compliance Reviewer",
-              "Observability Engineer"
-            ]
-          }
-        },
         {
           "attempt": 35,
           "version": 0,
@@ -696,6 +640,64 @@
               "Principal Architect",
               "Backend Engineer",
               "Database Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 44,
+          "version": 0,
+          "time": "2026-12-23T00:56:35+00:00",
+          "status": "deferred",
+          "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Backend Engineer",
+              "Database Engineer",
+              "API Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Backend Engineer",
+              "Database Engineer",
+              "API Engineer"
             ]
           }
         }
