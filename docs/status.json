@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2026-12-23",
-    "calls": 8,
-    "retry_after": "2026-12-23T20:18:45+00:00"
+    "day": "2026-12-24",
+    "calls": 2,
+    "retry_after": "2026-12-24T00:24:24+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 47,
-      "last_attempt": "2026-12-23T20:03:45+00:00",
+      "attempt": 48,
+      "last_attempt": "2026-12-24T00:09:24+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 47,
+        "attempt": 48,
         "version": 0,
-        "time": "2026-12-23T20:03:45+00:00",
+        "time": "2026-12-24T00:09:24+00:00",
         "status": "deferred",
-        "task": "Create a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps, trigger attacks with Space key and attack button, prevent double‑fire from rapid click/touch, and ensure UI controls (direction buttons, attack button, inventory toggle) do not overlap in portrait and landscape CSS breakpoints.",
+        "task": "Create a single-file index.html RPG MVP with an inline SVG player sprite containing exactly two idle frames (looping with vertical bob) and exactly three attack frames, animated via requestAnimationFrame; Space key and on-screen attack button trigger the attack cycle with double-fire prevention; game-coordinate hit detection reduces enemy HP to zero reliably with smooth health-bar width transition and hit flash; reaching zero HP shows a game-over state and a restart that resets all state; an I key and inventory button toggle an inventory overlay with placeholder slots; CSS portrait/landscape breakpoints keep direction, attack, and inventory buttons from overlapping; all controls are keyboard-focusable with accessible labels; no external libraries or assets.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Desktop Engineer",
             "Mobile Engineer",
-            "AI Engineer"
+            "AI Engineer",
+            "Data Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Desktop Engineer",
             "Mobile Engineer",
-            "AI Engineer"
+            "AI Engineer",
+            "Data Engineer"
           ]
         }
       },
@@ -82,8 +82,9 @@
         "More UI polish, accessibility refinements, and keyboard focus management",
         "Procedural tiles or dungeon generation for exploration depth",
         "Title screen, settings panel, and sound toggle",
-        "Walk/hurt/death animation states and multi‑frame sprite refinements",
+        "Walk/hurt/death animation states and multi-frame sprite refinements",
         "LocalStorage save/load for game state",
+        "Walk/hurt/death animation states and multi‑frame sprite refinements",
         "Implement hit detection using game coordinates (not SVG bounding rects) and ensure enemy HP reaches zero reliably with clean game‑over and restart",
         "Polish UI/UX with accessibility labels and keyboard focus management",
         "Fix arrow key direction mapping so ArrowUp moves up and ArrowDown moves down",
@@ -111,65 +112,9 @@
         "Refactor the inline SVG to contain exactly two idle frame elements and exactly three attack frame elements using procedural SVG shapes.",
         "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform.",
         "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle.",
-        "Prevent double-fire from touchstart and click on the attack button.",
-        "Verify no external animation libraries are used."
+        "Prevent double-fire from touchstart and click on the attack button."
       ],
       "history": [
-        {
-          "attempt": 38,
-          "version": 0,
-          "time": "2026-12-21T18:28:52+00:00",
-          "status": "deferred",
-          "task": "Build single-file index.html MVP 2D pixel-art RPG with core systems",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Product Director",
-              "Program Manager",
-              "Business Analyst"
-            ]
-          }
-        },
         {
           "attempt": 39,
           "version": 0,
@@ -701,6 +646,64 @@
               "Desktop Engineer",
               "Mobile Engineer",
               "AI Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 48,
+          "version": 0,
+          "time": "2026-12-24T00:09:24+00:00",
+          "status": "deferred",
+          "task": "Create a single-file index.html RPG MVP with an inline SVG player sprite containing exactly two idle frames (looping with vertical bob) and exactly three attack frames, animated via requestAnimationFrame; Space key and on-screen attack button trigger the attack cycle with double-fire prevention; game-coordinate hit detection reduces enemy HP to zero reliably with smooth health-bar width transition and hit flash; reaching zero HP shows a game-over state and a restart that resets all state; an I key and inventory button toggle an inventory overlay with placeholder slots; CSS portrait/landscape breakpoints keep direction, attack, and inventory buttons from overlapping; all controls are keyboard-focusable with accessible labels; no external libraries or assets.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Mobile Engineer",
+              "AI Engineer",
+              "Data Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Mobile Engineer",
+              "AI Engineer",
+              "Data Engineer"
             ]
           }
         }
