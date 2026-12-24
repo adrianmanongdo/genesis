@@ -1,5 +1,5 @@
 {
-  "attempt": 50,
+  "attempt": 51,
   "version": 0,
   "backlog": [
     "Quest system and dialogue boxes",
@@ -44,62 +44,6 @@
     "Prevent double-fire from touchstart and click on the attack button."
   ],
   "history": [
-    {
-      "attempt": 26,
-      "version": 0,
-      "time": "2026-12-19T14:40:29+00:00",
-      "status": "deferred",
-      "task": "",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 1,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Performance Engineer",
-          "Security Engineer",
-          "Privacy Engineer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Privacy Engineer"
-        ]
-      }
-    },
     {
       "attempt": 27,
       "version": 0,
@@ -1490,7 +1434,65 @@
           "Creative Director"
         ]
       }
+    },
+    {
+      "attempt": 51,
+      "version": 0,
+      "time": "2026-12-24T23:49:05+00:00",
+      "status": "deferred",
+      "task": "",
+      "reason": "Provider/format error: JSONDecodeError",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 1,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Refactoring Engineer",
+          "Creative Director",
+          "UX Researcher"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Refactoring Engineer",
+          "Creative Director",
+          "UX Researcher"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-24T19:42:37+00:00"
+  "last_attempt": "2026-12-24T23:49:05+00:00"
 }
