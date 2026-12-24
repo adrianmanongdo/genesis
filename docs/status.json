@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-24",
-    "calls": 2,
-    "retry_after": "2026-12-24T00:24:24+00:00"
+    "calls": 3,
+    "retry_after": "2026-12-24T06:10:32+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 48,
-      "last_attempt": "2026-12-24T00:09:24+00:00",
+      "attempt": 49,
+      "last_attempt": "2026-12-24T05:55:32+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 48,
+        "attempt": 49,
         "version": 0,
-        "time": "2026-12-24T00:09:24+00:00",
+        "time": "2026-12-24T05:55:32+00:00",
         "status": "deferred",
-        "task": "Create a single-file index.html RPG MVP with an inline SVG player sprite containing exactly two idle frames (looping with vertical bob) and exactly three attack frames, animated via requestAnimationFrame; Space key and on-screen attack button trigger the attack cycle with double-fire prevention; game-coordinate hit detection reduces enemy HP to zero reliably with smooth health-bar width transition and hit flash; reaching zero HP shows a game-over state and a restart that resets all state; an I key and inventory button toggle an inventory overlay with placeholder slots; CSS portrait/landscape breakpoints keep direction, attack, and inventory buttons from overlapping; all controls are keyboard-focusable with accessible labels; no external libraries or assets.",
-        "reason": "Incomplete model response",
+        "task": "",
+        "reason": "Provider/format error: JSONDecodeError",
         "summary": "",
         "review": {},
         "qa": [],
-        "calls": 2,
+        "calls": 1,
         "panels": {
           "plan": [
             "Product Director",
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Mobile Engineer",
             "AI Engineer",
-            "Data Engineer"
+            "Data Engineer",
+            "Refactoring Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Mobile Engineer",
             "AI Engineer",
-            "Data Engineer"
+            "Data Engineer",
+            "Refactoring Engineer"
           ]
         }
       },
@@ -115,62 +115,6 @@
         "Prevent double-fire from touchstart and click on the attack button."
       ],
       "history": [
-        {
-          "attempt": 39,
-          "version": 0,
-          "time": "2026-12-22T00:44:18+00:00",
-          "status": "deferred",
-          "task": "Create single-file index.html 2D pixel-art RPG MVP with inline SVG player sprite (2-frame idle bob, 3 attack frames), grid-based exploration, real-time combat with health-bar overlay that smoothly transitions and flashes on attack, toggleable inventory panel, localStorage save/load, responsive keyboard and continuous touch controls, portrait/landscape CSS breakpoints, accessibility labels and focus management, and a game-over state that resets all game state.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Research Analyst"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Program Manager",
-              "Business Analyst",
-              "Research Analyst"
-            ]
-          }
-        },
         {
           "attempt": 40,
           "version": 0,
@@ -704,6 +648,64 @@
               "Mobile Engineer",
               "AI Engineer",
               "Data Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 49,
+          "version": 0,
+          "time": "2026-12-24T05:55:32+00:00",
+          "status": "deferred",
+          "task": "",
+          "reason": "Provider/format error: JSONDecodeError",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 1,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "AI Engineer",
+              "Data Engineer",
+              "Refactoring Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "AI Engineer",
+              "Data Engineer",
+              "Refactoring Engineer"
             ]
           }
         }
