@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-25",
-    "calls": 4,
-    "retry_after": "2026-12-25T11:17:10+00:00"
+    "calls": 6,
+    "retry_after": "2026-12-25T17:51:25+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 53,
-      "last_attempt": "2026-12-25T11:02:10+00:00",
+      "attempt": 54,
+      "last_attempt": "2026-12-25T17:36:25+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 53,
+        "attempt": 54,
         "version": 0,
-        "time": "2026-12-25T11:02:10+00:00",
+        "time": "2026-12-25T17:36:25+00:00",
         "status": "deferred",
-        "task": "Implement a self-contained index.html MVP with an inline SVG player sprite (exactly two idle frames and exactly three attack frames), idle loop with vertical bob, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy, health-bar overlay with smooth width transition and hit flash, game-over state, and restart that resets all game state.",
+        "task": "Create a minimal viable 2D pixel-art RPG MVP with core systems: player movement, attack, animations, enemy, health bar, inventory, and save/load - all within 32KB file size constraint, single index.html, no external dependencies",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "UX Researcher",
             "VFX Designer",
-            "Sound Designer"
+            "Sound Designer",
+            "Narrative Designer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "UX Researcher",
             "VFX Designer",
-            "Sound Designer"
+            "Sound Designer",
+            "Narrative Designer"
           ]
         }
       },
@@ -115,64 +115,6 @@
         "Add multiple enemy types with simple AI"
       ],
       "history": [
-        {
-          "attempt": 44,
-          "version": 0,
-          "time": "2026-12-23T00:56:35+00:00",
-          "status": "deferred",
-          "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps(), trigger attack with Space key and attack button, prevent double‑fire, and ensure UI controls do not overlap in portrait/landscape breakpoints.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Backend Engineer",
-              "Database Engineer",
-              "API Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Backend Engineer",
-              "Database Engineer",
-              "API Engineer"
-            ]
-          }
-        },
         {
           "attempt": 45,
           "version": 0,
@@ -692,6 +634,64 @@
               "UX Researcher",
               "VFX Designer",
               "Sound Designer"
+            ]
+          }
+        },
+        {
+          "attempt": 54,
+          "version": 0,
+          "time": "2026-12-25T17:36:25+00:00",
+          "status": "deferred",
+          "task": "Create a minimal viable 2D pixel-art RPG MVP with core systems: player movement, attack, animations, enemy, health bar, inventory, and save/load - all within 32KB file size constraint, single index.html, no external dependencies",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "VFX Designer",
+              "Sound Designer",
+              "Narrative Designer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "VFX Designer",
+              "Sound Designer",
+              "Narrative Designer"
             ]
           }
         }
