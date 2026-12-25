@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-25",
-    "calls": 2,
-    "retry_after": "2026-12-25T03:43:01+00:00"
+    "calls": 4,
+    "retry_after": "2026-12-25T11:17:10+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 52,
-      "last_attempt": "2026-12-25T03:28:01+00:00",
+      "attempt": 53,
+      "last_attempt": "2026-12-25T11:02:10+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 52,
+        "attempt": 53,
         "version": 0,
-        "time": "2026-12-25T03:28:01+00:00",
+        "time": "2026-12-25T11:02:10+00:00",
         "status": "deferred",
-        "task": "Implement player multi‑frame sprite animation and attack triggering",
+        "task": "Implement a self-contained index.html MVP with an inline SVG player sprite (exactly two idle frames and exactly three attack frames), idle loop with vertical bob, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy, health-bar overlay with smooth width transition and hit flash, game-over state, and restart that resets all game state.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Creative Director",
             "UX Researcher",
-            "VFX Designer"
+            "VFX Designer",
+            "Sound Designer"
           ],
           "build": [
             "Principal Architect",
@@ -66,23 +66,33 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Creative Director",
             "UX Researcher",
-            "VFX Designer"
+            "VFX Designer",
+            "Sound Designer"
           ]
         }
       },
       "backlog": [
+        "Add toggleable inventory panel (I key or button) with placeholder slots",
+        "Add explicit portrait and landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls",
+        "Implement multiple enemy types with simple AI",
+        "Implement equipment system modifying player stats",
+        "Add localStorage save/load for game state",
+        "Add hit particle effects and procedural sound effects",
+        "Add title screen, settings panel, and sound toggle",
+        "Add walk/hurt/death animation states and multi-frame sprite refinements",
+        "Create larger scrolling world map with camera follow",
+        "Add quest system and dialogue boxes",
+        "Add multiple save slots and export/import of save files",
+        "Add procedural tiles or dungeon generation for exploration depth",
+        "Continue UI/UX polish, accessibility refinements, and keyboard focus management",
         "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
         "Implement vertical bob idle animation via CSS/JS",
         "Add Space‑key and on‑screen button attack triggering with double‑fire prevention",
         "Implement game‑coordinate hit detection and health‑bar width transition with flash",
         "Create game‑over state and restart that resets all game state",
-        "Add toggleable inventory panel (I key or button) with placeholder slots",
         "Design portrait/landscape CSS breakpoints ensuring UI buttons do not overlap direction controls",
         "Introduce multiple enemy types with simple AI",
-        "Implement equipment system modifying player stats",
-        "Add localStorage save/load for game state",
         "Quest system and dialogue boxes",
         "Larger scrolling world map with camera follow",
         "Equipment system that modifies player stats",
@@ -102,76 +112,9 @@
         "Create a toggleable inventory panel (e.g., overlay) shown/hidden by I key or inventory button, with placeholder slots",
         "Add explicit portrait and landscape breakpoints in CSS and ensure attack/inventory buttons do not overlap direction buttons",
         "Improve hit detection (using game coordinates rather than SVG bounding rects) and ensure enemy HP reaches zero reliably, with a clean game‑over state and restart that resets all state",
-        "Add multiple enemy types with simple AI",
-        "Develop equipment system that modifies player stats",
-        "Implement hit particle effects and procedural sound effects",
-        "Polish UI/UX: add accessibility labels, keyboard focus management, and additional UI polish",
-        "Create larger scrolling world map with camera follow",
-        "Implement a proper multi‑frame pixel‑art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling",
-        "Refactor the inline SVG to contain exactly two idle frame elements and exactly three attack frame elements using procedural SVG shapes",
-        "Implement the idle loop with CSS steps() or JS requestAnimationFrame toggling frame visibility, including a vertical bob on frame y/transform",
-        "Implement Space and touch button attack triggering that cycles through the three attack frames in order, then returns to idle",
-        "Prevent double-fire from touchstart and click on the attack button",
-        "Walk/hurt/death animation states and multi-frame sprite refinements"
+        "Add multiple enemy types with simple AI"
       ],
       "history": [
-        {
-          "attempt": 43,
-          "version": 0,
-          "time": "2026-12-22T20:58:29+00:00",
-          "status": "deferred",
-          "task": "Create a multi‑frame pixel‑art player sprite (inline SVG) with exactly two idle frames (looping with vertical bob) and exactly three attack frames, and implement animation scheduling via requestAnimationFrame or CSS steps() so that the idle animation runs by default and the attack animation is triggered by the Space key and the attack button, with double‑fire prevention.",
-          "reason": "Incomplete model response",
-          "summary": "Added inline SVG player sprite with exactly two idle frames (vertical bob) and three attack frames, implemented idle looping via setInterval, attack triggering via Space key and attack button with double‑fire prevention, and ensured no external libraries are used. Adjusted layout with portrait/landscape CSS breakpoints and positioned controls to avoid overlap.",
-          "review": {},
-          "qa": [],
-          "calls": 3,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Backend Engineer",
-              "Database Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Principal Architect",
-              "Backend Engineer",
-              "Database Engineer"
-            ]
-          }
-        },
         {
           "attempt": 44,
           "version": 0,
@@ -691,6 +634,64 @@
               "Creative Director",
               "UX Researcher",
               "VFX Designer"
+            ]
+          }
+        },
+        {
+          "attempt": 53,
+          "version": 0,
+          "time": "2026-12-25T11:02:10+00:00",
+          "status": "deferred",
+          "task": "Implement a self-contained index.html MVP with an inline SVG player sprite (exactly two idle frames and exactly three attack frames), idle loop with vertical bob, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy, health-bar overlay with smooth width transition and hit flash, game-over state, and restart that resets all game state.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "UX Researcher",
+              "VFX Designer",
+              "Sound Designer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "UX Researcher",
+              "VFX Designer",
+              "Sound Designer"
             ]
           }
         }
