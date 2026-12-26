@@ -1,5 +1,5 @@
 {
-  "attempt": 55,
+  "attempt": 56,
   "version": 0,
   "backlog": [
     "Implement multiple enemy types with simple AI (ranged, boss variants)",
@@ -44,63 +44,6 @@
     "Create game‑over state and restart that resets all game state"
   ],
   "history": [
-    {
-      "attempt": 31,
-      "version": 0,
-      "time": "2026-12-20T10:29:30+00:00",
-      "status": "deferred",
-      "task": "",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 1,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Site Reliability Engineer",
-          "Release Manager",
-          "Cost Controller"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Site Reliability Engineer",
-          "Cost Controller"
-        ]
-      }
-    },
     {
       "attempt": 32,
       "version": 0,
@@ -1493,7 +1436,63 @@
           "Narrative Designer"
         ]
       }
+    },
+    {
+      "attempt": 56,
+      "version": 0,
+      "time": "2026-12-26T02:23:47+00:00",
+      "status": "deferred",
+      "task": "",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 1,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Narrative Designer",
+          "QA Lead",
+          "Functional Tester"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Narrative Designer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-25T22:11:33+00:00"
+  "last_attempt": "2026-12-26T02:23:47+00:00"
 }
