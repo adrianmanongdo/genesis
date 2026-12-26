@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-26",
-    "calls": 1,
-    "retry_after": "2026-12-26T02:38:47+00:00"
+    "calls": 3,
+    "retry_after": "2026-12-26T09:16:39+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 56,
-      "last_attempt": "2026-12-26T02:23:47+00:00",
+      "attempt": 57,
+      "last_attempt": "2026-12-26T09:01:39+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 56,
+        "attempt": 57,
         "version": 0,
-        "time": "2026-12-26T02:23:47+00:00",
+        "time": "2026-12-26T09:01:39+00:00",
         "status": "deferred",
-        "task": "",
+        "task": "Create a single-file, dependency-free 2D pixel-art RPG MVP (index.html ≤32000 bytes; total ≤180000 bytes; ≤60 files) with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), an inline SVG player sprite with exactly two idle frames and exactly three attack frames plus a vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, a health-bar overlay with smooth width transition and hit flash synchronized to the attack frame timeline, a game-over state with restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
         "qa": [],
-        "calls": 1,
+        "calls": 2,
         "panels": {
           "plan": [
             "Product Director",
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Narrative Designer",
             "QA Lead",
-            "Functional Tester"
+            "Functional Tester",
+            "Regression Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -65,8 +65,7 @@
             "Release Manager",
             "Supply Chain Auditor",
             "Game QA",
-            "Technical Artist",
-            "Narrative Designer"
+            "Technical Artist"
           ]
         }
       },
@@ -113,64 +112,6 @@
         "Create game‑over state and restart that resets all game state"
       ],
       "history": [
-        {
-          "attempt": 47,
-          "version": 0,
-          "time": "2026-12-23T20:03:45+00:00",
-          "status": "deferred",
-          "task": "Create a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, schedule animations via requestAnimationFrame or CSS steps, trigger attacks with Space key and attack button, prevent double‑fire from rapid click/touch, and ensure UI controls (direction buttons, attack button, inventory toggle) do not overlap in portrait and landscape CSS breakpoints.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Desktop Engineer",
-              "Mobile Engineer",
-              "AI Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Desktop Engineer",
-              "Mobile Engineer",
-              "AI Engineer"
-            ]
-          }
-        },
         {
           "attempt": 48,
           "version": 0,
@@ -687,6 +628,61 @@
               "Game QA",
               "Technical Artist",
               "Narrative Designer"
+            ]
+          }
+        },
+        {
+          "attempt": 57,
+          "version": 0,
+          "time": "2026-12-26T09:01:39+00:00",
+          "status": "deferred",
+          "task": "Create a single-file, dependency-free 2D pixel-art RPG MVP (index.html ≤32000 bytes; total ≤180000 bytes; ≤60 files) with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), an inline SVG player sprite with exactly two idle frames and exactly three attack frames plus a vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, a health-bar overlay with smooth width transition and hit flash synchronized to the attack frame timeline, a game-over state with restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist"
             ]
           }
         }
