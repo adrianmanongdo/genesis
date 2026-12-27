@@ -1,5 +1,5 @@
 {
-  "attempt": 64,
+  "attempt": 65,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants)",
@@ -44,63 +44,6 @@
     "Implement an equipment system that modifies player stats."
   ],
   "history": [
-    {
-      "attempt": 40,
-      "version": 0,
-      "time": "2026-12-22T07:08:30+00:00",
-      "status": "deferred",
-      "task": "Implement a proper multi-frame pixel-art player sprite as inline SVG with two idle frames (looping) and three attack frames, and bind animations via CSS/JS frame scheduling.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Research Analyst",
-          "Technical Writer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Business Analyst",
-          "Research Analyst",
-          "Technical Writer"
-        ]
-      }
-    },
     {
       "attempt": 41,
       "version": 0,
@@ -1492,7 +1435,65 @@
           "Reliability Engineer"
         ]
       }
+    },
+    {
+      "attempt": 65,
+      "version": 0,
+      "time": "2026-12-27T20:56:35+00:00",
+      "status": "deferred",
+      "task": "Implement single-file index.html (<=32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), inline SVG player sprite with exactly two idle frames and exactly three attack frames plus vertical-bob idle loop, Space-key and on-screen attack button with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, health-bar overlay with smooth width transition and hit flash synchronized to attack frame timeline, game-over state with restart that resets all game state, toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Privacy Engineer",
+          "Reliability Engineer",
+          "DevOps Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Privacy Engineer",
+          "Reliability Engineer",
+          "DevOps Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-27T20:45:55+00:00"
+  "last_attempt": "2026-12-27T20:56:35+00:00"
 }
