@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-29",
-    "calls": 4,
-    "retry_after": "2026-12-29T08:44:49+00:00"
+    "calls": 6,
+    "retry_after": "2026-12-29T17:04:09+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 69,
-      "last_attempt": "2026-12-29T08:29:49+00:00",
+      "attempt": 70,
+      "last_attempt": "2026-12-29T16:49:09+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 69,
+        "attempt": 70,
         "version": 0,
-        "time": "2026-12-29T08:29:49+00:00",
+        "time": "2026-12-29T16:49:09+00:00",
         "status": "deferred",
-        "task": "Implement single-file index.html (<=32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp up, ArrowDown down), inline SVG player sprite with exactly two idle frames and exactly three attack frames plus vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, health-bar overlay with smooth width transition and hit flash synchronized to attack frame timeline, game-over state with restart that resets all game state, toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
+        "task": "Create a single‑file index.html (≤32,000 bytes) that implements a dependency‑free 2D pixel‑art RPG MVP with corrected arrow‑key movement, an inline SVG player sprite (exactly two idle frames and three attack frames with a vertical‑bob idle loop), Space‑key and on‑screen attack button with double‑fire prevention, game‑coordinate hit detection against a single enemy that can be defeated, a health‑bar overlay that smoothly transitions width and flashes on hit synchronized to the attack frame timeline, a game‑over state with a restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints ensuring attack/inventory buttons do not overlap direction controls, and localStorage save/load of the entire game state.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Release Manager",
             "Cost Controller",
-            "Supply Chain Auditor"
+            "Supply Chain Auditor",
+            "Compliance Reviewer"
           ],
           "build": [
             "Principal Architect",
@@ -66,11 +66,22 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Cost Controller"
+            "Cost Controller",
+            "Compliance Reviewer"
           ]
         }
       },
       "backlog": [
+        "Add multiple enemy types with simple AI (ranged, boss variants).",
+        "Implement an equipment system that modifies player stats.",
+        "Create a quest system with dialogue boxes.",
+        "Develop a larger scrolling world map with camera follow.",
+        "Add hit particle effects and procedural WebAudio sound effects with volume controls.",
+        "Design title screen, settings panel, and sound toggle.",
+        "Refine walk, hurt, death animation states and multi‑frame sprite details.",
+        "Support multiple save slots and export/import of save files.",
+        "Generate procedural tiles or dungeons for deeper exploration.",
+        "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints.",
         "Add multiple enemy types with simple AI (ranged, boss variants)",
         "Implement equipment system that modifies player stats",
         "Create quest system with dialogue boxes",
@@ -81,16 +92,10 @@
         "Support multiple save slots and export/import of save files",
         "Generate procedural tiles or dungeons for deeper exploration",
         "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
-        "Add multiple enemy types with simple AI (ranged, boss variants).",
         "Implement equipment system that modifies player stats.",
         "Create quest system with dialogue boxes.",
         "Develop larger scrolling world map with camera follow.",
-        "Add hit particle effects and procedural WebAudio sound effects with volume controls.",
-        "Design title screen, settings panel, and sound toggle.",
         "Refine walk, hurt, death animation states and multi-frame sprite details.",
-        "Support multiple save slots and export/import of save files.",
-        "Generate procedural tiles or dungeons for deeper exploration.",
-        "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints.",
         "Refine walk, hurt, death animation states and multi‑frame sprite details",
         "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
         "Implement vertical bob idle animation via CSS/JS",
@@ -106,71 +111,9 @@
         "Implement vertical bob idle animation via CSS/JS (verify after MVP)",
         "Add Space‑key and on‑screen button attack triggering with double‑fire prevention (verify after MVP)",
         "Implement game‑coordinate hit detection and health‑bar width transition with flash (verify after MVP)",
-        "Create game‑over state and restart that resets all game state (verify after MVP)",
-        "Design portrait/landscape CSS breakpoints ensuring UI buttons do not overlap direction controls (verify after MVP)",
-        "Introduce multiple enemy types with simple AI (verify after MVP)",
-        "Quest system and dialogue boxes (verify after MVP)",
-        "Implement an equipment system that modifies player stats."
+        "Create game‑over state and restart that resets all game state (verify after MVP)"
       ],
       "history": [
-        {
-          "attempt": 60,
-          "version": 0,
-          "time": "2026-12-26T23:10:58+00:00",
-          "status": "deferred",
-          "task": "Create a single-file index.html (≤32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), an inline SVG player sprite with exactly two idle frames and exactly three attack frames plus a vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, a health-bar overlay with smooth width transition and hit flash synchronized to the attack frame timeline, a game-over state with restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Automation Engineer",
-              "Exploratory Tester",
-              "Compatibility Tester"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Automation Engineer",
-              "Exploratory Tester",
-              "Compatibility Tester"
-            ]
-          }
-        },
         {
           "attempt": 61,
           "version": 0,
@@ -680,6 +623,63 @@
               "Game QA",
               "Technical Artist",
               "Cost Controller"
+            ]
+          }
+        },
+        {
+          "attempt": 70,
+          "version": 0,
+          "time": "2026-12-29T16:49:09+00:00",
+          "status": "deferred",
+          "task": "Create a single‑file index.html (≤32,000 bytes) that implements a dependency‑free 2D pixel‑art RPG MVP with corrected arrow‑key movement, an inline SVG player sprite (exactly two idle frames and three attack frames with a vertical‑bob idle loop), Space‑key and on‑screen attack button with double‑fire prevention, game‑coordinate hit detection against a single enemy that can be defeated, a health‑bar overlay that smoothly transitions width and flashes on hit synchronized to the attack frame timeline, a game‑over state with a restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints ensuring attack/inventory buttons do not overlap direction controls, and localStorage save/load of the entire game state.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Cost Controller",
+              "Supply Chain Auditor",
+              "Compliance Reviewer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Cost Controller",
+              "Compliance Reviewer"
             ]
           }
         }
