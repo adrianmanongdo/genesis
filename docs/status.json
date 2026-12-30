@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-30",
-    "calls": 9,
-    "retry_after": "2026-12-30T18:19:08+00:00"
+    "calls": 11,
+    "retry_after": "2026-12-30T23:44:13+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 75,
-      "last_attempt": "2026-12-30T18:04:08+00:00",
+      "attempt": 76,
+      "last_attempt": "2026-12-30T23:29:13+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 75,
+        "attempt": 76,
         "version": 0,
-        "time": "2026-12-30T18:04:08+00:00",
+        "time": "2026-12-30T23:29:13+00:00",
         "status": "deferred",
-        "task": "Repair the single-file index.html RPG MVP: cycle the player attack animation through the three SVG attack frames (f2, f3, f4) on successive attack ticks, guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting, position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect, and on load set the game-over state if the saved enemy HP is <= 0.",
-        "reason": "Incomplete model response",
-        "summary": "Implemented repaired single-file index.html MVP: player SVG with exactly 2 idle (f1) and 3 attack frames (f2,f3,f4); attack cycles through f2->f3->f4 each attack tick; restart guarded by stored loopId and cancelAnimationFrame; player sprite, enemy sprite, and health bar positioned via game coordinates scaled with getBoundingClientRect; on load, if saved enemy HP <= 0 sets game-over state and shows game-over screen; preserves arrow-key movement, Space/on-screen attack with double-fire prevention, inventory toggle (I key/button), localStorage save/load, explicit portrait/landscape breakpoints preventing control overlap. All vanilla, no external deps, under 32KB.",
+        "task": "Implement player HP, enemy attacks, and hurt/death animations for player and enemy.",
+        "reason": "Provider/format error: JSONDecodeError",
+        "summary": "",
         "review": {},
         "qa": [],
-        "calls": 3,
+        "calls": 2,
         "panels": {
           "plan": [
             "Product Director",
@@ -34,7 +34,8 @@
             "Game Engineer",
             "Pixel Artist",
             "Character Artist",
-            "Animator"
+            "Animator",
+            "Research Analyst"
           ],
           "build": [
             "Principal Architect",
@@ -63,9 +64,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Product Director",
             "Program Manager",
-            "Business Analyst"
+            "Business Analyst",
+            "Research Analyst"
           ]
         }
       },
@@ -112,64 +113,6 @@
         "Add localStorage save/load verification"
       ],
       "history": [
-        {
-          "attempt": 66,
-          "version": 0,
-          "time": "2026-12-28T06:58:00+00:00",
-          "status": "deferred",
-          "task": "Implement single-file index.html (<=32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), inline SVG player sprite with exactly two idle frames and exactly three attack frames plus vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, health-bar overlay with smooth width transition and hit flash synchronized to attack frame timeline, game-over state with restart that resets all game state, toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Reliability Engineer",
-              "DevOps Engineer",
-              "Site Reliability Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Reliability Engineer",
-              "DevOps Engineer",
-              "Site Reliability Engineer"
-            ]
-          }
-        },
         {
           "attempt": 67,
           "version": 0,
@@ -719,6 +662,62 @@
               "Product Director",
               "Program Manager",
               "Business Analyst"
+            ]
+          }
+        },
+        {
+          "attempt": 76,
+          "version": 0,
+          "time": "2026-12-30T23:29:13+00:00",
+          "status": "deferred",
+          "task": "Implement player HP, enemy attacks, and hurt/death animations for player and enemy.",
+          "reason": "Provider/format error: JSONDecodeError",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Research Analyst"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Program Manager",
+              "Business Analyst",
+              "Research Analyst"
             ]
           }
         }
