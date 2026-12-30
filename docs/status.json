@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2026-12-30",
-    "calls": 6,
-    "retry_after": "2026-12-30T10:49:44+00:00"
+    "calls": 9,
+    "retry_after": "2026-12-30T18:19:08+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,20 +11,20 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 74,
-      "last_attempt": "2026-12-30T10:34:44+00:00",
+      "attempt": 75,
+      "last_attempt": "2026-12-30T18:04:08+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 74,
+        "attempt": 75,
         "version": 0,
-        "time": "2026-12-30T10:34:44+00:00",
+        "time": "2026-12-30T18:04:08+00:00",
         "status": "deferred",
-        "task": "Repair the single-file index.html MVP: cycle the player attack animation through the three SVG attack frames f2, f3, f4 on successive attack ticks; guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting; position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect (or lock resolution) so they align on mobile/landscape; on load, if the saved enemy HP is <= 0, set the game-over state and show the game-over screen; add player HP, enemy attacks that reduce player HP, and hurt/death animations for the player and the enemy.",
+        "task": "Repair the single-file index.html RPG MVP: cycle the player attack animation through the three SVG attack frames (f2, f3, f4) on successive attack ticks, guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting, position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect, and on load set the game-over state if the saved enemy HP is <= 0.",
         "reason": "Incomplete model response",
-        "summary": "",
+        "summary": "Implemented repaired single-file index.html MVP: player SVG with exactly 2 idle (f1) and 3 attack frames (f2,f3,f4); attack cycles through f2->f3->f4 each attack tick; restart guarded by stored loopId and cancelAnimationFrame; player sprite, enemy sprite, and health bar positioned via game coordinates scaled with getBoundingClientRect; on load, if saved enemy HP <= 0 sets game-over state and shows game-over screen; preserves arrow-key movement, Space/on-screen attack with double-fire prevention, inventory toggle (I key/button), localStorage save/load, explicit portrait/landscape breakpoints preventing control overlap. All vanilla, no external deps, under 32KB.",
         "review": {},
         "qa": [],
-        "calls": 2,
+        "calls": 3,
         "panels": {
           "plan": [
             "Product Director",
@@ -34,8 +34,7 @@
             "Game Engineer",
             "Pixel Artist",
             "Character Artist",
-            "Animator",
-            "Configuration Manager"
+            "Animator"
           ],
           "build": [
             "Principal Architect",
@@ -64,9 +63,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Configuration Manager",
             "Product Director",
-            "Program Manager"
+            "Program Manager",
+            "Business Analyst"
           ]
         }
       },
@@ -81,6 +80,7 @@
         "Support multiple save slots and export/import of save files.",
         "Generate procedural tiles or dungeons for deeper exploration.",
         "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints.",
+        "Add player HP, enemy attacks, and hurt/death animations for the player and the enemy.",
         "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
         "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
         "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect.",
@@ -109,68 +109,9 @@
         "Add toggleable inventory panel (I key or button) with placeholder slots verification",
         "Add explicit portrait and landscape CSS breakpoints verification",
         "Add multiple enemy types with simple AI verification",
-        "Add localStorage save/load verification",
-        "Add hit particle effects and procedural sound effects verification"
+        "Add localStorage save/load verification"
       ],
       "history": [
-        {
-          "attempt": 65,
-          "version": 0,
-          "time": "2026-12-27T20:56:35+00:00",
-          "status": "deferred",
-          "task": "Implement single-file index.html (<=32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), inline SVG player sprite with exactly two idle frames and exactly three attack frames plus vertical-bob idle loop, Space-key and on-screen attack button with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, health-bar overlay with smooth width transition and hit flash synchronized to attack frame timeline, game-over state with restart that resets all game state, toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Privacy Engineer",
-              "Reliability Engineer",
-              "DevOps Engineer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Privacy Engineer",
-              "Reliability Engineer",
-              "DevOps Engineer"
-            ]
-          }
-        },
         {
           "attempt": 66,
           "version": 0,
@@ -723,6 +664,61 @@
               "Configuration Manager",
               "Product Director",
               "Program Manager"
+            ]
+          }
+        },
+        {
+          "attempt": 75,
+          "version": 0,
+          "time": "2026-12-30T18:04:08+00:00",
+          "status": "deferred",
+          "task": "Repair the single-file index.html RPG MVP: cycle the player attack animation through the three SVG attack frames (f2, f3, f4) on successive attack ticks, guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting, position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect, and on load set the game-over state if the saved enemy HP is <= 0.",
+          "reason": "Incomplete model response",
+          "summary": "Implemented repaired single-file index.html MVP: player SVG with exactly 2 idle (f1) and 3 attack frames (f2,f3,f4); attack cycles through f2->f3->f4 each attack tick; restart guarded by stored loopId and cancelAnimationFrame; player sprite, enemy sprite, and health bar positioned via game coordinates scaled with getBoundingClientRect; on load, if saved enemy HP <= 0 sets game-over state and shows game-over screen; preserves arrow-key movement, Space/on-screen attack with double-fire prevention, inventory toggle (I key/button), localStorage save/load, explicit portrait/landscape breakpoints preventing control overlap. All vanilla, no external deps, under 32KB.",
+          "review": {},
+          "qa": [],
+          "calls": 3,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Product Director",
+              "Program Manager",
+              "Business Analyst"
             ]
           }
         }

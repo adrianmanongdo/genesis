@@ -1,5 +1,5 @@
 {
-  "attempt": 74,
+  "attempt": 75,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants).",
@@ -12,6 +12,7 @@
     "Support multiple save slots and export/import of save files.",
     "Generate procedural tiles or dungeons for deeper exploration.",
     "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints.",
+    "Add player HP, enemy attacks, and hurt/death animations for the player and the enemy.",
     "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
     "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
     "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect.",
@@ -40,68 +41,9 @@
     "Add toggleable inventory panel (I key or button) with placeholder slots verification",
     "Add explicit portrait and landscape CSS breakpoints verification",
     "Add multiple enemy types with simple AI verification",
-    "Add localStorage save/load verification",
-    "Add hit particle effects and procedural sound effects verification"
+    "Add localStorage save/load verification"
   ],
   "history": [
-    {
-      "attempt": 50,
-      "version": 0,
-      "time": "2026-12-24T19:42:37+00:00",
-      "status": "deferred",
-      "task": "Implement a self‑contained inline SVG player sprite with exactly two idle frames (looping with vertical bob) and exactly three attack frames, animate via requestAnimationFrame or CSS steps, trigger attacks with Space key and on‑screen button while preventing double‑fire, use game‑coordinate hit detection to reduce enemy HP to zero reliably, provide smooth health‑bar width transition with hit flash, show game‑over state and restart that resets all state, add a toggleable inventory overlay via I key or button with placeholder slots, and ensure UI direction, attack and inventory buttons respect portrait/landscape CSS breakpoints without overlap and are keyboard‑focusable with accessible labels.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Data Engineer",
-          "Refactoring Engineer",
-          "Creative Director"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Data Engineer",
-          "Refactoring Engineer",
-          "Creative Director"
-        ]
-      }
-    },
     {
       "attempt": 51,
       "version": 0,
@@ -1511,7 +1453,62 @@
           "Program Manager"
         ]
       }
+    },
+    {
+      "attempt": 75,
+      "version": 0,
+      "time": "2026-12-30T18:04:08+00:00",
+      "status": "deferred",
+      "task": "Repair the single-file index.html RPG MVP: cycle the player attack animation through the three SVG attack frames (f2, f3, f4) on successive attack ticks, guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting, position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect, and on load set the game-over state if the saved enemy HP is <= 0.",
+      "reason": "Incomplete model response",
+      "summary": "Implemented repaired single-file index.html MVP: player SVG with exactly 2 idle (f1) and 3 attack frames (f2,f3,f4); attack cycles through f2->f3->f4 each attack tick; restart guarded by stored loopId and cancelAnimationFrame; player sprite, enemy sprite, and health bar positioned via game coordinates scaled with getBoundingClientRect; on load, if saved enemy HP <= 0 sets game-over state and shows game-over screen; preserves arrow-key movement, Space/on-screen attack with double-fire prevention, inventory toggle (I key/button), localStorage save/load, explicit portrait/landscape breakpoints preventing control overlap. All vanilla, no external deps, under 32KB.",
+      "review": {},
+      "qa": [],
+      "calls": 3,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Product Director",
+          "Program Manager",
+          "Business Analyst"
+        ]
+      }
     }
   ],
-  "last_attempt": "2026-12-30T10:34:44+00:00"
+  "last_attempt": "2026-12-30T18:04:08+00:00"
 }
