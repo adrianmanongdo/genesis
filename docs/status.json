@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2027-01-01",
-    "calls": 6,
-    "retry_after": "2027-01-01T00:42:46+00:00"
+    "calls": 8,
+    "retry_after": "2027-01-01T07:18:06+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 82,
-      "last_attempt": "2027-01-01T00:27:46+00:00",
+      "attempt": 83,
+      "last_attempt": "2027-01-01T07:03:06+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 82,
+        "attempt": 83,
         "version": 0,
-        "time": "2027-01-01T00:27:46+00:00",
+        "time": "2027-01-01T07:03:06+00:00",
         "status": "deferred",
-        "task": "Implement game-over state initialization and restart guard in single-file RPG MVP",
+        "task": "Build a single-file index.html RPG MVP with procedural pixel-art sprites: player movement, attack frames cycling each tick, enemy simple AI, player/enemy HP, hurt and death states, game-over overlay with restart guard (cancelAnimationFrame before restart), load-time game-over check when saved enemy HP <= 0, localStorage save/load, and responsive portrait/landscape CSS breakpoints with no external dependencies.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Database Engineer",
             "API Engineer",
-            "Desktop Engineer"
+            "Desktop Engineer",
+            "Mobile Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Database Engineer",
             "API Engineer",
-            "Desktop Engineer"
+            "Desktop Engineer",
+            "Mobile Engineer"
           ]
         }
       },
@@ -83,6 +83,7 @@
         "Support multiple save slots and export/import of save files",
         "Generate procedural tiles or dungeons for deeper exploration",
         "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
+        "Add touch controls for mobile devices",
         "Cycle through f2,f3,f4 during attack (change frame each attack tick)",
         "Guard restart with a loop ID and cancelAnimationFrame before restarting",
         "Lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
@@ -111,67 +112,9 @@
         "Add player HP, enemy attacks, and hurt/death animations per backlog.",
         "Refine walk, hurt, death animation states and multi‑frame sprite details.",
         "Implement equipment system that modifies player stats.",
-        "Create quest system with dialogue boxes.",
-        "Develop larger scrolling world map with camera follow."
+        "Create quest system with dialogue boxes."
       ],
       "history": [
-        {
-          "attempt": 73,
-          "version": 0,
-          "time": "2026-12-30T03:02:30+00:00",
-          "status": "deferred",
-          "task": "",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 1,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Observability Engineer",
-              "Configuration Manager"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Observability Engineer",
-              "Configuration Manager",
-              "Product Director"
-            ]
-          }
-        },
         {
           "attempt": 74,
           "version": 0,
@@ -680,6 +623,64 @@
               "Database Engineer",
               "API Engineer",
               "Desktop Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 83,
+          "version": 0,
+          "time": "2027-01-01T07:03:06+00:00",
+          "status": "deferred",
+          "task": "Build a single-file index.html RPG MVP with procedural pixel-art sprites: player movement, attack frames cycling each tick, enemy simple AI, player/enemy HP, hurt and death states, game-over overlay with restart guard (cancelAnimationFrame before restart), load-time game-over check when saved enemy HP <= 0, localStorage save/load, and responsive portrait/landscape CSS breakpoints with no external dependencies.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "API Engineer",
+              "Desktop Engineer",
+              "Mobile Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "API Engineer",
+              "Desktop Engineer",
+              "Mobile Engineer"
             ]
           }
         }

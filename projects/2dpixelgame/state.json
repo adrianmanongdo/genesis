@@ -1,5 +1,5 @@
 {
-  "attempt": 82,
+  "attempt": 83,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants)",
@@ -12,6 +12,7 @@
     "Support multiple save slots and export/import of save files",
     "Generate procedural tiles or dungeons for deeper exploration",
     "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
+    "Add touch controls for mobile devices",
     "Cycle through f2,f3,f4 during attack (change frame each attack tick)",
     "Guard restart with a loop ID and cancelAnimationFrame before restarting",
     "Lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
@@ -40,66 +41,9 @@
     "Add player HP, enemy attacks, and hurt/death animations per backlog.",
     "Refine walk, hurt, death animation states and multi‑frame sprite details.",
     "Implement equipment system that modifies player stats.",
-    "Create quest system with dialogue boxes.",
-    "Develop larger scrolling world map with camera follow."
+    "Create quest system with dialogue boxes."
   ],
   "history": [
-    {
-      "attempt": 58,
-      "version": 0,
-      "time": "2026-12-26T15:39:34+00:00",
-      "status": "deferred",
-      "task": "Create a single‑file index.html (≤32 KB) that implements a 2D pixel‑art RPG core with corrected arrow‑key movement (ArrowUp moves up, ArrowDown moves down), an inline SVG player sprite containing exactly two idle frames and exactly three attack frames plus a vertical‑bob idle loop, Space‑key and on‑screen attack button with double‑fire prevention, game‑coordinate hit detection against one enemy whose HP reaches zero reliably, a health‑bar overlay with smooth width transition and flash synchronized to the attack timeline, a game‑over state with restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons never overlap direction controls, and localStorage save/load of game state.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Functional Tester",
-          "Regression Engineer",
-          "Automation Engineer"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Automation Engineer"
-        ]
-      }
-    },
     {
       "attempt": 59,
       "version": 0,
@@ -1508,7 +1452,65 @@
           "Desktop Engineer"
         ]
       }
+    },
+    {
+      "attempt": 83,
+      "version": 0,
+      "time": "2027-01-01T07:03:06+00:00",
+      "status": "deferred",
+      "task": "Build a single-file index.html RPG MVP with procedural pixel-art sprites: player movement, attack frames cycling each tick, enemy simple AI, player/enemy HP, hurt and death states, game-over overlay with restart guard (cancelAnimationFrame before restart), load-time game-over check when saved enemy HP <= 0, localStorage save/load, and responsive portrait/landscape CSS breakpoints with no external dependencies.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "API Engineer",
+          "Desktop Engineer",
+          "Mobile Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "API Engineer",
+          "Desktop Engineer",
+          "Mobile Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2027-01-01T00:27:46+00:00"
+  "last_attempt": "2027-01-01T07:03:06+00:00"
 }
