@@ -1,5 +1,5 @@
 {
-  "attempt": 80,
+  "attempt": 81,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants)",
@@ -14,9 +14,12 @@
     "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
     "Cycle through f2,f3,f4 during attack (change frame each attack tick)",
     "Guard restart with a loop ID and cancelAnimationFrame before restarting",
-    "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
+    "Lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
     "On load, if S.ehp<=0 set S.go=true and show game-over screen",
     "Add explicit portrait and landscape CSS breakpoints verification",
+    "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
+    "Implement vertical bob idle animation via CSS/JS",
+    "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
     "Add multiple enemy types with simple AI verification",
     "Add localStorage save/load verification",
     "Add multiple enemy types with simple AI (ranged, boss variants).",
@@ -38,68 +41,9 @@
     "Refine walk, hurt, death animation states and multi‑frame sprite details.",
     "Implement equipment system that modifies player stats.",
     "Create quest system with dialogue boxes.",
-    "Develop larger scrolling world map with camera follow.",
-    "Refine walk, hurt, death animation states and multi‑frame sprite details",
-    "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
-    "Implement vertical bob idle animation via CSS/JS"
+    "Develop larger scrolling world map with camera follow."
   ],
   "history": [
-    {
-      "attempt": 56,
-      "version": 0,
-      "time": "2026-12-26T02:23:47+00:00",
-      "status": "deferred",
-      "task": "",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 1,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Narrative Designer",
-          "QA Lead",
-          "Functional Tester"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Narrative Designer"
-        ]
-      }
-    },
     {
       "attempt": 57,
       "version": 0,
@@ -1503,7 +1447,65 @@
           "Database Engineer"
         ]
       }
+    },
+    {
+      "attempt": 81,
+      "version": 0,
+      "time": "2027-01-01T00:19:39+00:00",
+      "status": "rejected",
+      "task": "Implement the core combat system in the single-file index.html RPG MVP: player HP, enemy attacks, and hurt/death animations for the player and the enemy, using procedural pixel-art sprites and no external dependencies.",
+      "reason": "File count outside limits",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Backend Engineer",
+          "Database Engineer",
+          "API Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Backend Engineer",
+          "Database Engineer",
+          "API Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2027-01-01T00:17:36+00:00"
+  "last_attempt": "2027-01-01T00:19:39+00:00"
 }
