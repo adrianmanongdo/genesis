@@ -1,5 +1,5 @@
 {
-  "attempt": 83,
+  "attempt": 84,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants)",
@@ -23,6 +23,10 @@
     "Add multiple enemy types with simple AI verification",
     "Add localStorage save/load verification",
     "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
+    "Add player HP, enemy attacks, and hurt/death animations per backlog.",
+    "Refine walk, hurt, death animation states and multi‑frame sprite details.",
+    "Implement equipment system that modifies player stats.",
+    "Create quest system with dialogue boxes.",
     "Add multiple enemy types with simple AI (ranged, boss variants).",
     "Implement an equipment system that modifies player stats.",
     "Create a quest system with dialogue boxes.",
@@ -37,70 +41,9 @@
     "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
     "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
     "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect.",
-    "On load, if S.ehp<=0 set S.go=true and show game-over screen.",
-    "Add player HP, enemy attacks, and hurt/death animations per backlog.",
-    "Refine walk, hurt, death animation states and multi‑frame sprite details.",
-    "Implement equipment system that modifies player stats.",
-    "Create quest system with dialogue boxes."
+    "On load, if S.ehp<=0 set S.go=true and show game-over screen."
   ],
   "history": [
-    {
-      "attempt": 59,
-      "version": 0,
-      "time": "2026-12-26T19:43:02+00:00",
-      "status": "deferred",
-      "task": "Implement core 2D pixel‑art RPG MVP with corrected arrow‑key movement, player sprite (2 idle, 3 attack frames, vertical‑bob idle loop), Space‑key and on‑screen attack button with double‑fire prevention, game‑coordinate hit detection vs a single enemy, health‑bar overlay with smooth width transition and flash, game‑over state with restart, toggleable inventory panel (I key or button), portrait/landscape CSS breakpoints, and localStorage save/load.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Regression Engineer",
-          "Automation Engineer",
-          "Exploratory Tester"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Automation Engineer",
-          "Exploratory Tester"
-        ]
-      }
-    },
     {
       "attempt": 60,
       "version": 0,
@@ -1510,7 +1453,65 @@
           "Mobile Engineer"
         ]
       }
+    },
+    {
+      "attempt": 84,
+      "version": 0,
+      "time": "2027-01-01T15:43:10+00:00",
+      "status": "deferred",
+      "task": "Implement core combat system in a single-file index.html RPG MVP: player HP, enemy attacks, hurt and death animations, procedural pixel-art sprites, no external dependencies.",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Desktop Engineer",
+          "Mobile Engineer",
+          "AI Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Desktop Engineer",
+          "Mobile Engineer",
+          "AI Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2027-01-01T07:03:06+00:00"
+  "last_attempt": "2027-01-01T15:43:10+00:00"
 }
