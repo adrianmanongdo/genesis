@@ -1,9 +1,8 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2026-12-31",
-    "calls": 6,
-    "retry_after": "2026-12-31T19:22:11+00:00"
+    "day": "2027-01-01",
+    "calls": 2
   },
   "projects": {
     "2dpixelgame": {
@@ -11,16 +10,16 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 79,
-      "last_attempt": "2026-12-31T19:07:11+00:00",
-      "status": "deferred",
+      "attempt": 80,
+      "last_attempt": "2027-01-01T00:17:36+00:00",
+      "status": "rejected",
       "last": {
-        "attempt": 79,
+        "attempt": 80,
         "version": 0,
-        "time": "2026-12-31T19:07:11+00:00",
-        "status": "deferred",
-        "task": "Implement core combat system: player HP, enemy attacks, and hurt/death animations for both player and enemy in the single-file index.html RPG MVP.",
-        "reason": "Incomplete model response",
+        "time": "2027-01-01T00:17:36+00:00",
+        "status": "rejected",
+        "task": "Implement core combat system: player HP, enemy attacks, hurt/death animations, and game-over state in a single-file index.html RPG MVP using procedural pixel-art sprites and no external dependencies.",
+        "reason": "Unsupported file: delete",
         "summary": "",
         "review": {},
         "qa": [],
@@ -35,8 +34,8 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Technical Writer",
-            "Backend Engineer"
+            "Backend Engineer",
+            "Database Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -65,13 +64,30 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Technical Writer",
             "Principal Architect",
-            "Backend Engineer"
+            "Backend Engineer",
+            "Database Engineer"
           ]
         }
       },
       "backlog": [
+        "Add multiple enemy types with simple AI (ranged, boss variants)",
+        "Implement equipment system that modifies player stats",
+        "Create quest system with dialogue boxes",
+        "Develop larger scrolling world map with camera follow",
+        "Add hit particle effects and procedural WebAudio sound effects with volume controls",
+        "Design title screen, settings panel, and sound toggle",
+        "Refine walk, hurt, death animation states and multi-frame sprite details",
+        "Support multiple save slots and export/import of save files",
+        "Generate procedural tiles or dungeons for deeper exploration",
+        "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
+        "Cycle through f2,f3,f4 during attack (change frame each attack tick)",
+        "Guard restart with a loop ID and cancelAnimationFrame before restarting",
+        "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
+        "On load, if S.ehp<=0 set S.go=true and show game-over screen",
+        "Add explicit portrait and landscape CSS breakpoints verification",
+        "Add multiple enemy types with simple AI verification",
+        "Add localStorage save/load verification",
         "Add multiple enemy types with simple AI (ranged, boss variants).",
         "Implement an equipment system that modifies player stats.",
         "Create a quest system with dialogue boxes.",
@@ -89,88 +105,14 @@
         "On load, if S.ehp<=0 set S.go=true and show game-over screen.",
         "Add player HP, enemy attacks, and hurt/death animations per backlog.",
         "Refine walk, hurt, death animation states and multi‑frame sprite details.",
-        "Add multiple enemy types with simple AI (ranged, boss variants)",
-        "Implement equipment system that modifies player stats",
-        "Create quest system with dialogue boxes",
-        "Develop larger scrolling world map with camera follow",
-        "Add hit particle effects and procedural WebAudio sound effects with volume controls",
-        "Design title screen, settings panel, and sound toggle",
-        "Refine walk, hurt, death animation states and multi-frame sprite details",
-        "Support multiple save slots and export/import of save files",
-        "Generate procedural tiles or dungeons for deeper exploration",
-        "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
         "Implement equipment system that modifies player stats.",
         "Create quest system with dialogue boxes.",
         "Develop larger scrolling world map with camera follow.",
         "Refine walk, hurt, death animation states and multi‑frame sprite details",
         "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
-        "Implement vertical bob idle animation via CSS/JS",
-        "Add Space‑key and on‑screen button attack triggering with double‑fire prevention verification",
-        "Implement game‑coordinate hit detection and health‑bar width transition with flash verification",
-        "Create game‑over state and restart that resets all game state verification",
-        "Add toggleable inventory panel (I key or button) with placeholder slots verification",
-        "Add explicit portrait and landscape CSS breakpoints verification",
-        "Add multiple enemy types with simple AI verification",
-        "Add localStorage save/load verification"
+        "Implement vertical bob idle animation via CSS/JS"
       ],
       "history": [
-        {
-          "attempt": 70,
-          "version": 0,
-          "time": "2026-12-29T16:49:09+00:00",
-          "status": "deferred",
-          "task": "Create a single‑file index.html (≤32,000 bytes) that implements a dependency‑free 2D pixel‑art RPG MVP with corrected arrow‑key movement, an inline SVG player sprite (exactly two idle frames and three attack frames with a vertical‑bob idle loop), Space‑key and on‑screen attack button with double‑fire prevention, game‑coordinate hit detection against a single enemy that can be defeated, a health‑bar overlay that smoothly transitions width and flashes on hit synchronized to the attack frame timeline, a game‑over state with a restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints ensuring attack/inventory buttons do not overlap direction controls, and localStorage save/load of the entire game state.",
-          "reason": "Incomplete model response",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Cost Controller",
-              "Supply Chain Auditor",
-              "Compliance Reviewer"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Cost Controller",
-              "Compliance Reviewer"
-            ]
-          }
-        },
         {
           "attempt": 71,
           "version": 0,
@@ -720,6 +662,63 @@
               "Technical Writer",
               "Principal Architect",
               "Backend Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 80,
+          "version": 0,
+          "time": "2027-01-01T00:17:36+00:00",
+          "status": "rejected",
+          "task": "Implement core combat system: player HP, enemy attacks, hurt/death animations, and game-over state in a single-file index.html RPG MVP using procedural pixel-art sprites and no external dependencies.",
+          "reason": "Unsupported file: delete",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Backend Engineer",
+              "Database Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Principal Architect",
+              "Backend Engineer",
+              "Database Engineer"
             ]
           }
         }
