@@ -2,8 +2,8 @@
   "schema": 1,
   "usage": {
     "day": "2027-01-01",
-    "calls": 10,
-    "retry_after": "2027-01-01T15:58:10+00:00"
+    "calls": 12,
+    "retry_after": "2027-01-01T22:07:02+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 84,
-      "last_attempt": "2027-01-01T15:43:10+00:00",
+      "attempt": 85,
+      "last_attempt": "2027-01-01T21:52:02+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 84,
+        "attempt": 85,
         "version": 0,
-        "time": "2027-01-01T15:43:10+00:00",
+        "time": "2027-01-01T21:52:02+00:00",
         "status": "deferred",
-        "task": "Implement core combat system in a single-file index.html RPG MVP: player HP, enemy attacks, hurt and death animations, procedural pixel-art sprites, no external dependencies.",
+        "task": "Implement core combat system with player HP, enemy attacks, hurt and death animations using procedural pixel-art sprites in a single-file index.html",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Desktop Engineer",
             "Mobile Engineer",
-            "AI Engineer"
+            "AI Engineer",
+            "Data Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,9 +66,9 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Desktop Engineer",
             "Mobile Engineer",
-            "AI Engineer"
+            "AI Engineer",
+            "Data Engineer"
           ]
         }
       },
@@ -79,7 +79,7 @@
         "Develop larger scrolling world map with camera follow",
         "Add hit particle effects and procedural WebAudio sound effects with volume controls",
         "Design title screen, settings panel, and sound toggle",
-        "Refine walk, hurt, death animation states and multi-frame sprite details",
+        "Refine walk, hurt, death animation states and multi‑frame sprite details",
         "Support multiple save slots and export/import of save files",
         "Generate procedural tiles or dungeons for deeper exploration",
         "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
@@ -91,6 +91,7 @@
         "Add explicit portrait and landscape CSS breakpoints verification",
         "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
         "Implement vertical bob idle animation via CSS/JS",
+        "Refine walk, hurt, death animation states and multi-frame sprite details",
         "Add multiple enemy types with simple AI verification",
         "Add localStorage save/load verification",
         "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
@@ -111,65 +112,9 @@
         "Add player HP, enemy attacks, and hurt/death animations for the player and the enemy.",
         "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
         "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
-        "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect.",
-        "On load, if S.ehp<=0 set S.go=true and show game-over screen."
+        "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect."
       ],
       "history": [
-        {
-          "attempt": 75,
-          "version": 0,
-          "time": "2026-12-30T18:04:08+00:00",
-          "status": "deferred",
-          "task": "Repair the single-file index.html RPG MVP: cycle the player attack animation through the three SVG attack frames (f2, f3, f4) on successive attack ticks, guard restart by storing the requestAnimationFrame loop ID and calling cancelAnimationFrame before restarting, position the player sprite and health bar overlays using game coordinates scaled via getBoundingClientRect, and on load set the game-over state if the saved enemy HP is <= 0.",
-          "reason": "Incomplete model response",
-          "summary": "Implemented repaired single-file index.html MVP: player SVG with exactly 2 idle (f1) and 3 attack frames (f2,f3,f4); attack cycles through f2->f3->f4 each attack tick; restart guarded by stored loopId and cancelAnimationFrame; player sprite, enemy sprite, and health bar positioned via game coordinates scaled with getBoundingClientRect; on load, if saved enemy HP <= 0 sets game-over state and shows game-over screen; preserves arrow-key movement, Space/on-screen attack with double-fire prevention, inventory toggle (I key/button), localStorage save/load, explicit portrait/landscape breakpoints preventing control overlap. All vanilla, no external deps, under 32KB.",
-          "review": {},
-          "qa": [],
-          "calls": 3,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Product Director",
-              "Program Manager",
-              "Business Analyst"
-            ]
-          }
-        },
         {
           "attempt": 76,
           "version": 0,
@@ -683,6 +628,64 @@
               "Desktop Engineer",
               "Mobile Engineer",
               "AI Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 85,
+          "version": 0,
+          "time": "2027-01-01T21:52:02+00:00",
+          "status": "deferred",
+          "task": "Implement core combat system with player HP, enemy attacks, hurt and death animations using procedural pixel-art sprites in a single-file index.html",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Mobile Engineer",
+              "AI Engineer",
+              "Data Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "Mobile Engineer",
+              "AI Engineer",
+              "Data Engineer"
             ]
           }
         }

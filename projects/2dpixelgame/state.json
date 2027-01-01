@@ -1,5 +1,5 @@
 {
-  "attempt": 84,
+  "attempt": 85,
   "version": 0,
   "backlog": [
     "Add multiple enemy types with simple AI (ranged, boss variants)",
@@ -8,7 +8,7 @@
     "Develop larger scrolling world map with camera follow",
     "Add hit particle effects and procedural WebAudio sound effects with volume controls",
     "Design title screen, settings panel, and sound toggle",
-    "Refine walk, hurt, death animation states and multi-frame sprite details",
+    "Refine walk, hurt, death animation states and multi‑frame sprite details",
     "Support multiple save slots and export/import of save files",
     "Generate procedural tiles or dungeons for deeper exploration",
     "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints",
@@ -20,6 +20,7 @@
     "Add explicit portrait and landscape CSS breakpoints verification",
     "Refactor inline SVG to exactly two idle and three attack frames using procedural shapes",
     "Implement vertical bob idle animation via CSS/JS",
+    "Refine walk, hurt, death animation states and multi-frame sprite details",
     "Add multiple enemy types with simple AI verification",
     "Add localStorage save/load verification",
     "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect",
@@ -40,68 +41,9 @@
     "Add player HP, enemy attacks, and hurt/death animations for the player and the enemy.",
     "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
     "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
-    "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect.",
-    "On load, if S.ehp<=0 set S.go=true and show game-over screen."
+    "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect."
   ],
   "history": [
-    {
-      "attempt": 60,
-      "version": 0,
-      "time": "2026-12-26T23:10:58+00:00",
-      "status": "deferred",
-      "task": "Create a single-file index.html (≤32,000 bytes) dependency-free 2D pixel-art RPG MVP with corrected arrow-key movement (ArrowUp moves up, ArrowDown moves down), an inline SVG player sprite with exactly two idle frames and exactly three attack frames plus a vertical-bob idle loop, Space-key and on-screen button attack triggering with double-fire prevention, game-coordinate hit detection against one enemy whose HP reaches zero reliably, a health-bar overlay with smooth width transition and hit flash synchronized to the attack frame timeline, a game-over state with restart that resets all game state, a toggleable inventory panel (I key or button) with placeholder slots, explicit portrait/landscape CSS breakpoints so attack/inventory buttons do not overlap direction controls, and localStorage save/load of game state.",
-      "reason": "Incomplete model response",
-      "summary": "",
-      "review": {},
-      "qa": [],
-      "calls": 2,
-      "panels": {
-        "plan": [
-          "Product Director",
-          "Principal Architect",
-          "Business Analyst",
-          "Program Manager",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Automation Engineer",
-          "Exploratory Tester",
-          "Compatibility Tester"
-        ],
-        "build": [
-          "Principal Architect",
-          "Refactoring Engineer",
-          "Game Engineer",
-          "Pixel Artist",
-          "Character Artist",
-          "Animator",
-          "Technical Artist",
-          "Level Designer",
-          "Networking Engineer",
-          "Game QA",
-          "Frontend Engineer",
-          "UI Designer",
-          "Accessibility Specialist",
-          "Design Systems Engineer"
-        ],
-        "review": [
-          "QA Lead",
-          "Functional Tester",
-          "Regression Engineer",
-          "Security Engineer",
-          "Performance Engineer",
-          "Accessibility Specialist",
-          "Release Manager",
-          "Supply Chain Auditor",
-          "Game QA",
-          "Technical Artist",
-          "Automation Engineer",
-          "Exploratory Tester",
-          "Compatibility Tester"
-        ]
-      }
-    },
     {
       "attempt": 61,
       "version": 0,
@@ -1511,7 +1453,65 @@
           "AI Engineer"
         ]
       }
+    },
+    {
+      "attempt": 85,
+      "version": 0,
+      "time": "2027-01-01T21:52:02+00:00",
+      "status": "deferred",
+      "task": "Implement core combat system with player HP, enemy attacks, hurt and death animations using procedural pixel-art sprites in a single-file index.html",
+      "reason": "Incomplete model response",
+      "summary": "",
+      "review": {},
+      "qa": [],
+      "calls": 2,
+      "panels": {
+        "plan": [
+          "Product Director",
+          "Principal Architect",
+          "Business Analyst",
+          "Program Manager",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Mobile Engineer",
+          "AI Engineer",
+          "Data Engineer"
+        ],
+        "build": [
+          "Principal Architect",
+          "Refactoring Engineer",
+          "Game Engineer",
+          "Pixel Artist",
+          "Character Artist",
+          "Animator",
+          "Technical Artist",
+          "Level Designer",
+          "Networking Engineer",
+          "Game QA",
+          "Frontend Engineer",
+          "UI Designer",
+          "Accessibility Specialist",
+          "Design Systems Engineer"
+        ],
+        "review": [
+          "QA Lead",
+          "Functional Tester",
+          "Regression Engineer",
+          "Security Engineer",
+          "Performance Engineer",
+          "Accessibility Specialist",
+          "Release Manager",
+          "Supply Chain Auditor",
+          "Game QA",
+          "Technical Artist",
+          "Mobile Engineer",
+          "AI Engineer",
+          "Data Engineer"
+        ]
+      }
     }
   ],
-  "last_attempt": "2027-01-01T15:43:10+00:00"
+  "last_attempt": "2027-01-01T21:52:02+00:00"
 }
