@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "usage": {
-    "day": "2027-01-01",
-    "calls": 12,
-    "retry_after": "2027-01-01T22:07:02+00:00"
+    "day": "2027-01-02",
+    "calls": 2,
+    "retry_after": "2027-01-02T02:33:38+00:00"
   },
   "projects": {
     "2dpixelgame": {
@@ -11,15 +11,15 @@
       "runtime": "web",
       "active": true,
       "version": 0,
-      "attempt": 85,
-      "last_attempt": "2027-01-01T21:52:02+00:00",
+      "attempt": 86,
+      "last_attempt": "2027-01-02T02:18:38+00:00",
       "status": "deferred",
       "last": {
-        "attempt": 85,
+        "attempt": 86,
         "version": 0,
-        "time": "2027-01-01T21:52:02+00:00",
+        "time": "2027-01-02T02:18:38+00:00",
         "status": "deferred",
-        "task": "Implement core combat system with player HP, enemy attacks, hurt and death animations using procedural pixel-art sprites in a single-file index.html",
+        "task": "Create base HTML5 canvas game structure with game loop, input handling, localStorage save/load skeleton, and procedural pixel-art sprite generation for player (2 idle frames, 3 attack frames) and enemy (idle, hurt, death). Implement responsive CSS with portrait/landscape breakpoints and canvas scaling via getBoundingClientRect.",
         "reason": "Incomplete model response",
         "summary": "",
         "review": {},
@@ -35,9 +35,9 @@
             "Pixel Artist",
             "Character Artist",
             "Animator",
-            "Mobile Engineer",
             "AI Engineer",
-            "Data Engineer"
+            "Data Engineer",
+            "Refactoring Engineer"
           ],
           "build": [
             "Principal Architect",
@@ -66,13 +66,21 @@
             "Supply Chain Auditor",
             "Game QA",
             "Technical Artist",
-            "Mobile Engineer",
             "AI Engineer",
-            "Data Engineer"
+            "Data Engineer",
+            "Refactoring Engineer"
           ]
         }
       },
       "backlog": [
+        "Implement player movement animation (walk cycles) and attack state with frame cycling (f2,f3,f4 per attack tick).",
+        "Implement enemy AI: move toward player, attack in range, apply damage.",
+        "Add player/enemy HP bars, hurt/death animations, and knockback.",
+        "Create game-over overlay with restart button that calls cancelAnimationFrame before restarting.",
+        "Add inventory UI, equipment system, quest dialogue, and larger scrolling world map.",
+        "Procedural tile/dungeon generation, particle effects, WebAudio sound effects with volume controls.",
+        "Title screen, settings panel, sound toggle, multiple save slots, export/import saves.",
+        "Accessibility labels, keyboard focus management, touch controls for mobile.",
         "Add multiple enemy types with simple AI (ranged, boss variants)",
         "Implement equipment system that modifies player stats",
         "Create quest system with dialogue boxes",
@@ -104,73 +112,9 @@
         "Create a quest system with dialogue boxes.",
         "Develop a larger scrolling world map with camera follow.",
         "Add hit particle effects and procedural WebAudio sound effects with volume controls.",
-        "Design title screen, settings panel, and sound toggle.",
-        "Refine walk, hurt, death animation states and multi-frame sprite details.",
-        "Support multiple save slots and export/import of save files.",
-        "Generate procedural tiles or dungeons for deeper exploration.",
-        "Polish UI/UX with accessibility labels, keyboard focus management, and additional breakpoints.",
-        "Add player HP, enemy attacks, and hurt/death animations for the player and the enemy.",
-        "Cycle through f2,f3,f4 during attack (e.g., change frame each attack tick).",
-        "Guard restart with a loop ID and cancelAnimationFrame before restarting.",
-        "Either lock resolution or apply scale factor to overlay positions using getBoundingClientRect."
+        "Design title screen, settings panel, and sound toggle."
       ],
       "history": [
-        {
-          "attempt": 76,
-          "version": 0,
-          "time": "2026-12-30T23:29:13+00:00",
-          "status": "deferred",
-          "task": "Implement player HP, enemy attacks, and hurt/death animations for player and enemy.",
-          "reason": "Provider/format error: JSONDecodeError",
-          "summary": "",
-          "review": {},
-          "qa": [],
-          "calls": 2,
-          "panels": {
-            "plan": [
-              "Product Director",
-              "Principal Architect",
-              "Business Analyst",
-              "Program Manager",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Research Analyst"
-            ],
-            "build": [
-              "Principal Architect",
-              "Refactoring Engineer",
-              "Game Engineer",
-              "Pixel Artist",
-              "Character Artist",
-              "Animator",
-              "Technical Artist",
-              "Level Designer",
-              "Networking Engineer",
-              "Game QA",
-              "Frontend Engineer",
-              "UI Designer",
-              "Accessibility Specialist",
-              "Design Systems Engineer"
-            ],
-            "review": [
-              "QA Lead",
-              "Functional Tester",
-              "Regression Engineer",
-              "Security Engineer",
-              "Performance Engineer",
-              "Accessibility Specialist",
-              "Release Manager",
-              "Supply Chain Auditor",
-              "Game QA",
-              "Technical Artist",
-              "Program Manager",
-              "Business Analyst",
-              "Research Analyst"
-            ]
-          }
-        },
         {
           "attempt": 77,
           "version": 0,
@@ -686,6 +630,64 @@
               "Mobile Engineer",
               "AI Engineer",
               "Data Engineer"
+            ]
+          }
+        },
+        {
+          "attempt": 86,
+          "version": 0,
+          "time": "2027-01-02T02:18:38+00:00",
+          "status": "deferred",
+          "task": "Create base HTML5 canvas game structure with game loop, input handling, localStorage save/load skeleton, and procedural pixel-art sprite generation for player (2 idle frames, 3 attack frames) and enemy (idle, hurt, death). Implement responsive CSS with portrait/landscape breakpoints and canvas scaling via getBoundingClientRect.",
+          "reason": "Incomplete model response",
+          "summary": "",
+          "review": {},
+          "qa": [],
+          "calls": 2,
+          "panels": {
+            "plan": [
+              "Product Director",
+              "Principal Architect",
+              "Business Analyst",
+              "Program Manager",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "AI Engineer",
+              "Data Engineer",
+              "Refactoring Engineer"
+            ],
+            "build": [
+              "Principal Architect",
+              "Refactoring Engineer",
+              "Game Engineer",
+              "Pixel Artist",
+              "Character Artist",
+              "Animator",
+              "Technical Artist",
+              "Level Designer",
+              "Networking Engineer",
+              "Game QA",
+              "Frontend Engineer",
+              "UI Designer",
+              "Accessibility Specialist",
+              "Design Systems Engineer"
+            ],
+            "review": [
+              "QA Lead",
+              "Functional Tester",
+              "Regression Engineer",
+              "Security Engineer",
+              "Performance Engineer",
+              "Accessibility Specialist",
+              "Release Manager",
+              "Supply Chain Auditor",
+              "Game QA",
+              "Technical Artist",
+              "AI Engineer",
+              "Data Engineer",
+              "Refactoring Engineer"
             ]
           }
         }
